@@ -54,8 +54,10 @@ versions.
 
 ### Optional local legacy inventory
 
-The title screen can preview a compatible 231-row legacy inventory JSON selected
-from the device, then install its Regular, Express, and Bonus campaigns in that
+The [import panel](https://chiamaslab.github.io/opentrainyard-play/#import)
+accepts a local file, drag and drop, or pasted JSON. All three paths use
+the same size limit and 231-row validation. Players can review the counts
+and install the Regular, Express, and Bonus campaigns in that
 browser’s IndexedDB. The app does not include, download, proxy, or upload that
 file, and it never fetches remote images referenced by it. Imported records are
 labelled local-only with unresolved rights (`NOASSERTION`). Installing on

@@ -159,7 +159,7 @@ follows the starter layout.
 ## Local legacy compatibility profile
 
 The web app can preview and install the repository-era 231-row legacy inventory
-JSON when the user chooses that file from their device. OpenTrainyard does not
+JSON when the user selects or drops a file or pastes its contents. OpenTrainyard does not
 bundle, fetch, proxy, or provide that inventory. The browser importer:
 
 - accepts only a root JSON array matching the exact known 231-row profile and

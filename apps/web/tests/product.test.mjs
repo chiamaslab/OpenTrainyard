@@ -359,6 +359,26 @@ test("only keyboard board navigation moves focus imperatively", async () => {
   assert.doesNotMatch(source, /homeHeadingRef|gameHeadingRef|autoFocus/);
 });
 
+test("the import panel precedes the puzzle list and links to the external JSON file", async () => {
+  const html = (await (await fetchApp("/", "text/html")).text()).replaceAll("<!-- -->", "");
+  const start = html.indexOf('id="import"');
+  assert.ok(start >= 0 && start < html.indexOf('id="level-list"'));
+  const panel = html.slice(start, html.indexOf('id="level-list"'));
+  assert.match(panel, /Import original Trainyard puzzles/);
+  assert.match(panel, /href="https:\/\/github\.com\/micoloth\/OpenTrainyard\/blob\/main\/assets\/all_puzzles_clean_ordered\.json"/);
+  assert.match(panel, /Download raw file/);
+  assert.match(panel, /Choose a JSON file or drop it here/);
+  assert.match(panel, /Paste JSON instead/);
+  assert.doesNotMatch(panel, /class="legacy-install-button"/);
+  for (const root of [publicRoot, builtClientRoot]) {
+    for (const folder of ["", "assets/", "packs/starter/"]) {
+      await assert.rejects(access(new URL(folder + "all_puzzles_clean_ordered.json", root)), {
+        code: "ENOENT",
+      });
+    }
+  }
+});
+
 test("legacy campaigns are explicit local-file installs with scoped navigation", async () => {
   const [source, progressSource, legacySource, css] = await Promise.all([
     readFile(new URL("../app/TrainyardGame.tsx", import.meta.url), "utf8"),

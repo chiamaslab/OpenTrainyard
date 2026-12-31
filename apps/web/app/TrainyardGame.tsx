@@ -38,6 +38,7 @@ import { groupStarterCampaignPuzzles } from "./campaignChapters";
 import {
   LEGACY_COLLECTION_ORDER,
   LEGACY_INVENTORY_BYTE_LIMIT,
+  LEGACY_INVENTORY_ROW_COUNT,
   openLegacyPackRepository,
   previewLegacyInventory,
   type InstalledLegacyPack,
@@ -517,6 +518,8 @@ export default function TrainyardGame() {
   const mergeCueRefs = useRef<Map<string, HTMLSpanElement>>(new Map());
   const cellRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const legacyImportRef = useRef<HTMLDetailsElement>(null);
+  const legacyPasteRef = useRef<HTMLTextAreaElement>(null);
   const legacyFileInputRef = useRef<HTMLInputElement>(null);
   const gestureRef = useRef<Gesture | null>(null);
   const engineRef = useRef<EngineAdapter | null>(null);
@@ -1220,6 +1223,7 @@ export default function TrainyardGame() {
     );
     if (!nextCampaign || nextCampaign.id === activeCampaign.id) return;
 
+    if (legacyImportPhase === "installed") setLegacyImportPhase("idle");
     saveCurrentDraft();
     resetSimulation();
     setTool("draw");
@@ -1873,13 +1877,28 @@ export default function TrainyardGame() {
     }
   };
 
-  const previewLegacyFile = async (
-    event: ChangeEvent<HTMLInputElement>,
-  ) => {
-    const file = event.target.files?.[0];
-    event.target.value = "";
-    if (!file) return;
+  useEffect(() => {
+    const revealImport = () => {
+      const panel = legacyImportRef.current;
+      if (!panel || window.location.hash !== "#import") return;
+      panel.open = true;
+      panel.scrollIntoView({ block: "start" });
+    };
+    revealImport();
+    window.addEventListener("hashchange", revealImport);
+    return () => window.removeEventListener("hashchange", revealImport);
+  }, [screen]);
 
+  useEffect(() => {
+    if (legacyImportPhase !== "installed") return;
+    legacyImportRef.current?.closest(".level-library")?.scrollIntoView({ block: "start" });
+  }, [legacyImportPhase]);
+
+  const legacyBusy =
+    legacyImportPhase === "previewing" || legacyImportPhase === "installing";
+
+  const previewLegacyFile = async (file: File) => {
+    if (legacyBusy) return;
     const requestId = legacyPreviewRequestRef.current + 1;
     legacyPreviewRequestRef.current = requestId;
     setLegacyPreviewFile(null);
@@ -1950,10 +1969,10 @@ export default function TrainyardGame() {
       }
       setInstalledLegacyPack(nextInstalled);
       setCampaigns(campaignsFromInstalledPack(nextInstalled));
+      setLegacyPreviewFile(null);
       setLegacyImportPhase("installed");
-      setAnnouncement(
-        "The legacy campaigns are installed only in this browser. Starter remains selected.",
-      );
+      if (legacyImportRef.current) legacyImportRef.current.open = false;
+      setAnnouncement("Regular, Express and Bonus are ready in this browser.");
     } catch (error) {
       const message =
         error instanceof Error
@@ -2154,47 +2173,227 @@ export default function TrainyardGame() {
               <span>{activeCampaign.puzzles.length} yards</span>
             </div>
 
-            <div
-              className="campaign-tabs"
-              role="tablist"
-              aria-label="Puzzle campaigns"
-            >
-              {[
-                {
-                  id: STARTER_CAMPAIGN_ID,
-                  label: "Starter",
-                },
-                ...LEGACY_COLLECTION_ORDER.map((category) => ({
-                  id: LEGACY_CAMPAIGN_IDS[category],
-                  label: category.replace(/ puzzles$/, ""),
-                })),
-              ].map((tab) => {
-                const campaign = campaigns.find(
-                  (candidate) => candidate.id === tab.id,
-                );
-                return (
+            {installedLegacyPack && (
+              <div className="campaign-tabs" role="tablist" aria-label="Puzzle campaigns">
+                {campaigns.map((campaign) => (
                   <button
-                    key={tab.id}
+                    key={campaign.id}
                     type="button"
                     role="tab"
-                    aria-selected={activeCampaign.id === tab.id}
+                    aria-selected={activeCampaign.id === campaign.id}
                     aria-controls="level-list"
-                    disabled={!campaign}
-                    title={
-                      campaign
-                        ? `${campaign.puzzles.length} puzzles`
-                        : "Install a local legacy inventory to unlock this campaign."
-                    }
-                    onClick={() => selectCampaign(tab.id)}
+                    onClick={() => selectCampaign(campaign.id)}
                   >
-                    {tab.label}
-                    {campaign?.localOnly && (
-                      <small>{campaign.puzzles.length}</small>
-                    )}
+                    {campaign.label}
+                    {campaign.localOnly && <small>{campaign.puzzles.length}</small>}
                   </button>
-                );
-              })}
-            </div>
+                ))}
+              </div>
+            )}
+
+            <details
+              className="legacy-import-card"
+              id="import"
+              ref={legacyImportRef}
+              onToggle={(event) => {
+                if (!event.currentTarget.open && window.location.hash === "#import") {
+                  window.history.replaceState(
+                    window.history.state, "", window.location.pathname + window.location.search,
+                  );
+                }
+              }}
+            >
+              <summary>
+                <span>
+                  {installedLegacyPack
+                    ? "Original Trainyard puzzles"
+                    : "Import original Trainyard puzzles"}
+                </span>
+                <small>
+                  {installedLegacyPack
+                    ? `${installedLegacyPack.counts.puzzles} installed`
+                    : LEGACY_INVENTORY_ROW_COUNT}
+                </small>
+              </summary>
+              <div className="legacy-import-actions">
+                <p>
+                  Add Regular, Express and Bonus to this browser. Use a file
+                  you have permission to use.
+                </p>
+                <ol className="legacy-steps">
+                  <li>
+                    <a
+                      href="https://github.com/micoloth/OpenTrainyard/blob/main/assets/all_puzzles_clean_ordered.json"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Open the puzzle file on GitHub <span aria-hidden="true">↗</span>
+                    </a>{" "}
+                    and choose <strong>Download raw file</strong> or{" "}
+                    <strong>Copy raw file</strong>.
+                  </li>
+                  <li>
+                    Return here to preview the JSON, then choose{" "}
+                    <strong>Install on this browser</strong>.
+                  </li>
+                </ol>
+                <button
+                  type="button"
+                  className="legacy-file-button"
+                  disabled={legacyBusy}
+                  onClick={() => legacyFileInputRef.current?.click()}
+                  onDragOver={(event) => {
+                    event.preventDefault();
+                    event.dataTransfer.dropEffect = "copy";
+                  }}
+                  onDrop={(event) => {
+                    event.preventDefault();
+                    const files = event.dataTransfer.files;
+                    if (files.length === 1) {
+                      void previewLegacyFile(files[0]);
+                    } else {
+                      setLegacyPreviewFile(null);
+                      setLegacyImportPhase("error");
+                      setLegacyImportError("Drop one JSON file at a time.");
+                    }
+                  }}
+                >
+                  Choose a JSON file or drop it here
+                  <small>all_puzzles_clean_ordered.json</small>
+                </button>
+                <input
+                  ref={legacyFileInputRef}
+                  type="file"
+                  hidden
+                  accept="application/json,.json"
+                  aria-label="Choose puzzle inventory"
+                  onChange={(event) => {
+                    const file = event.target.files?.[0];
+                    event.target.value = "";
+                    if (file) void previewLegacyFile(file);
+                  }}
+                />
+                <details className="legacy-paste">
+                  <summary>Paste JSON instead</summary>
+                  <textarea
+                    ref={legacyPasteRef}
+                    aria-label="Puzzle JSON"
+                    placeholder="Paste the raw file contents here"
+                    rows={3}
+                    spellCheck={false}
+                    autoComplete="off"
+                    disabled={legacyBusy}
+                  />
+                  <button
+                    type="button"
+                    className="legacy-file-button"
+                    disabled={legacyBusy}
+                    onClick={(event) => {
+                      const field = legacyPasteRef.current;
+                      if (!field) return;
+                      const file = new File([field.value], "Pasted puzzles.json");
+                      field.value = "";
+                      event.currentTarget.closest("details")?.removeAttribute("open");
+                      void previewLegacyFile(file);
+                    }}
+                  >
+                    Preview pasted JSON
+                  </button>
+                </details>
+                <p className="legacy-safety-note">
+                  Nothing is uploaded. Linked images are never fetched.
+                  Redistribution rights are not verified.
+                </p>
+                {legacyStorageError && (
+                  <p className="legacy-storage-warning" role="status">
+                    {legacyStorageError}
+                  </p>
+                )}
+                {legacyImportError && (
+                  <p className="legacy-import-error" role="alert">
+                    {legacyImportError}
+                  </p>
+                )}
+                {legacyImportPhase === "previewing" && (
+                  <p className="legacy-import-status" role="status">
+                    Checking {LEGACY_INVENTORY_ROW_COUNT} puzzles locally…
+                  </p>
+                )}
+                {legacyPreviewFile && (
+                  <div className="legacy-preview" aria-label="Legacy pack preview">
+                    <div className="legacy-preview-heading" role="status">
+                      <div>
+                        <small>{legacyPreviewFile.preview.counts.puzzles} puzzles ready</small>
+                        <strong>{legacyPreviewFile.fileName}</strong>
+                      </div>
+                      <span>{formatFileSize(legacyPreviewFile.fileSize)}</span>
+                    </div>
+                    <p className="legacy-counts">
+                      {LEGACY_COLLECTION_ORDER.map((category) =>
+                        `${legacyPreviewFile.preview.counts.byCategory[category]} ${category.replace(/ puzzles$/, "")}`,
+                      ).join(" · ")}
+                    </p>
+                    <button
+                      type="button"
+                      className="legacy-install-button"
+                      onClick={installLegacyPack}
+                      disabled={!legacyRepositoryAvailable || legacyBusy}
+                    >
+                      {legacyImportPhase === "installing"
+                        ? "Installing locally…"
+                        : "Install on this browser"}
+                    </button>
+                    <details className="legacy-file-details">
+                      <summary>Validation details</summary>
+                      <dl className="legacy-preview-facts">
+                        <div>
+                          <dt>SHA-256</dt>
+                          <dd>{legacyPreviewFile.preview.pack.sourceSha256}</dd>
+                        </div>
+                        <div>
+                          <dt>Rows</dt>
+                          <dd>{legacyPreviewFile.preview.counts.rows}</dd>
+                        </div>
+                        <div>
+                          <dt>Puzzles</dt>
+                          <dd>{legacyPreviewFile.preview.counts.puzzles}</dd>
+                        </div>
+                        <div>
+                          <dt>Campaigns</dt>
+                          <dd>{legacyPreviewFile.preview.counts.collections}</dd>
+                        </div>
+                        {LEGACY_COLLECTION_ORDER.map((category) => (
+                          <div key={category}>
+                            <dt>{category.replace(/ puzzles$/, "")}</dt>
+                            <dd>
+                              {
+                                legacyPreviewFile.preview.counts.byCategory[
+                                  category
+                                ]
+                              }
+                            </dd>
+                          </div>
+                        ))}
+                        <div>
+                          <dt>Rights</dt>
+                          <dd>Unknown · NOASSERTION</dd>
+                        </div>
+                      </dl>
+                      <ul className="legacy-preview-warnings">
+                        {legacyPreviewFile.preview.warnings.map((warning) => (
+                          <li key={warning}>{warning}</li>
+                        ))}
+                      </ul>
+                    </details>
+                  </div>
+                )}
+              </div>
+            </details>
+            {legacyImportPhase === "installed" && (
+              <p className="legacy-installed-note" role="status">
+                Installed in this browser. Choose Regular, Express or Bonus above.
+              </p>
+            )}
 
             {showStarterChapters ? (
               <ol
@@ -2285,147 +2484,6 @@ export default function TrainyardGame() {
               onConfirm={clearAllProgress}
               ready={sessionReady}
             />
-          </section>
-
-          <section
-            className="legacy-import-card"
-            aria-labelledby="legacy-import-title"
-          >
-            <div className="legacy-import-copy">
-              <p className="section-label">Optional compatibility pack</p>
-              <h2 id="legacy-import-title">Use a local legacy inventory</h2>
-              <p>
-                Choose the known Trainyard inventory JSON from your device to
-                preview Regular, Express, and Bonus campaigns. OpenTrainyard
-                does not include or download that file.{" "}
-                <a
-                  href="https://github.com/micoloth/OpenTrainyard/tree/main/assets"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View the upstream project’s assets
-                </a>
-              </p>
-              <p className="legacy-safety-note">
-                The file stays in this browser. Nothing is uploaded, and URLs
-                or images referenced by it are never fetched. Copyright and
-                redistribution rights are not verified.
-              </p>
-              {installedLegacyPack && (
-                <p className="legacy-installed-note">
-                  Installed in this browser ·{" "}
-                  {installedLegacyPack.counts.puzzles} puzzles · rights unknown
-                  (NOASSERTION)
-                </p>
-              )}
-            </div>
-
-            <div className="legacy-import-actions">
-              <button
-                type="button"
-                className="legacy-file-button"
-                onClick={() => legacyFileInputRef.current?.click()}
-                disabled={
-                  legacyImportPhase === "previewing" ||
-                  legacyImportPhase === "installing"
-                }
-              >
-                {legacyImportPhase === "previewing"
-                  ? "Checking local file…"
-                  : "Choose legacy inventory JSON"}
-              </button>
-              <input
-                ref={legacyFileInputRef}
-                className="sr-only"
-                type="file"
-                accept="application/json,.json"
-                onChange={previewLegacyFile}
-                tabIndex={-1}
-              />
-
-              {legacyStorageError && (
-                <p className="legacy-storage-warning" role="status">
-                  {legacyStorageError}
-                </p>
-              )}
-              {legacyImportError && (
-                <p className="legacy-import-error" role="alert">
-                  {legacyImportError}
-                </p>
-              )}
-              {legacyImportPhase === "previewing" && (
-                <p className="legacy-import-status" role="status">
-                  Validating all 231 puzzle maps locally…
-                </p>
-              )}
-
-              {legacyPreviewFile && (
-                <div className="legacy-preview" aria-label="Legacy pack preview">
-                  <div className="legacy-preview-heading">
-                    <div>
-                      <small>Validated local file</small>
-                      <strong>{legacyPreviewFile.fileName}</strong>
-                    </div>
-                    <span>{formatFileSize(legacyPreviewFile.fileSize)}</span>
-                  </div>
-                  <dl className="legacy-preview-facts">
-                    <div>
-                      <dt>SHA-256</dt>
-                      <dd>{legacyPreviewFile.preview.pack.sourceSha256}</dd>
-                    </div>
-                    <div>
-                      <dt>Rows</dt>
-                      <dd>{legacyPreviewFile.preview.counts.rows}</dd>
-                    </div>
-                    <div>
-                      <dt>Puzzles</dt>
-                      <dd>{legacyPreviewFile.preview.counts.puzzles}</dd>
-                    </div>
-                    <div>
-                      <dt>Campaigns</dt>
-                      <dd>{legacyPreviewFile.preview.counts.collections}</dd>
-                    </div>
-                    {LEGACY_COLLECTION_ORDER.map((category) => (
-                      <div key={category}>
-                        <dt>{category.replace(/ puzzles$/, "")}</dt>
-                        <dd>
-                          {
-                            legacyPreviewFile.preview.counts.byCategory[
-                              category
-                            ]
-                          }
-                        </dd>
-                      </div>
-                    ))}
-                    <div>
-                      <dt>Rights</dt>
-                      <dd>Unknown · NOASSERTION</dd>
-                    </div>
-                  </dl>
-                  <ul className="legacy-preview-warnings">
-                    {legacyPreviewFile.preview.warnings.map((warning) => (
-                      <li key={warning}>{warning}</li>
-                    ))}
-                  </ul>
-                  <button
-                    type="button"
-                    className="legacy-install-button"
-                    onClick={installLegacyPack}
-                    disabled={
-                      !legacyRepositoryAvailable ||
-                      legacyImportPhase === "installing" ||
-                      legacyImportPhase === "installed"
-                    }
-                  >
-                    {legacyImportPhase === "installing"
-                      ? "Installing locally…"
-                      : legacyImportPhase === "installed"
-                        ? "Installed on this browser"
-                        : "Install on this browser"}
-                  </button>
-                </div>
-              )}
-            </div>
           </section>
         </main>
 

@@ -8,6 +8,21 @@ switches, painters and splitters. Your drafts and progress stay in your
 browser. Once the home screen says “Offline ready”, you can play without a
 connection.
 
+## Import original Trainyard puzzles
+
+The optional file adds **231 puzzles** across Regular (98), Express (68)
+and Bonus (65). Only import a copy you have permission to use.
+
+1. [Open the puzzle file on the upstream project’s GitHub page](https://github.com/micoloth/OpenTrainyard/blob/main/assets/all_puzzles_clean_ordered.json).
+   Choose **Download raw file** or **Copy raw file**.
+2. [Open the importer](https://chiamaslab.github.io/opentrainyard-play/#import).
+   Choose or drop `all_puzzles_clean_ordered.json`, or select **Paste JSON instead**.
+3. Review the counts, choose **Install on this browser**, then pick a campaign.
+
+The game validates and stores the puzzles in your browser. It never uploads
+the file or fetches the images referenced in it. Repeat the import on each
+device or browser you use.
+
 ## Run locally
 
 With Node.js 22.13.0 or newer and npm, run these commands from the repository root.
@@ -45,10 +60,7 @@ affiliation with or endorsement from the original game's creators.
 
 The earlier project maintains its own [puzzle inventory, artwork and
 audio](https://github.com/micoloth/OpenTrainyard/tree/main/assets). This
-repository ships only the original starter pack and web artwork. If you
-already have a compatible inventory that you are entitled to use, choose
-**Use a local legacy inventory** in the game. The browser reads the file
-locally. It does not upload it or fetch images or other legacy assets.
+repository ships only the original starter pack and web artwork.
 
 The [CC0 1.0 dedication](LICENSE) covers project contributions to the
 extent their authors hold the rights. Third-party material retains its own

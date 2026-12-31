@@ -226,18 +226,16 @@ a {
   margin-inline: auto;
   grid-template-areas:
     "hero library"
-    "utility library"
-    "legacy legacy";
+    "utility library";
   grid-template-columns: minmax(300px, 0.72fr) minmax(0, 1.35fr);
-  grid-template-rows: auto 1fr auto;
+  grid-template-rows: auto 1fr;
   gap: 1rem;
   align-items: start;
 }
 
 .home-hero,
 .level-library,
-.home-utility,
-.legacy-import-card {
+.home-utility {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow);
 }
@@ -460,10 +458,6 @@ a {
   background: var(--paper-strong);
   color: var(--ink);
   box-shadow: 0 2px 8px rgba(23, 33, 30, 0.09);
-}
-
-.campaign-tabs button:disabled {
-  opacity: 0.42;
 }
 
 .campaign-tabs small {
@@ -760,47 +754,129 @@ a {
 }
 
 .legacy-import-card {
-  grid-area: legacy;
-  display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-  gap: 1rem;
-  padding: clamp(1rem, 2.5vw, 1.45rem);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  background: var(--paper);
+  margin-top: 0.85rem;
+  scroll-margin-top: 1rem;
+  border: 1px solid rgba(28, 91, 77, 0.22);
+  border-radius: 11px;
+  background: rgba(70, 168, 117, 0.075);
   color: var(--ink);
 }
 
-.legacy-import-copy h2 {
-  margin: 0;
-  font-size: 1.15rem;
-  font-weight: 860;
-  letter-spacing: -0.025em;
+.legacy-import-card summary {
+  cursor: pointer;
+  color: #205548;
+  font-weight: 800;
 }
 
-.legacy-import-copy > p:not(.section-label) {
-  margin: 0.7rem 0 0;
-  color: var(--ink-soft);
-  font-size: 0.72rem;
-  line-height: 1.5;
+.legacy-import-card > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  list-style: none;
+  min-height: 48px;
+  padding: 0.7rem 0.85rem;
+  font-size: 0.84rem;
+  line-height: 1.3;
 }
 
-.legacy-safety-note {
-  padding: 0.65rem 0.72rem;
-  border-left: 3px solid var(--yellow);
-  border-radius: 0 8px 8px 0;
-  background: rgba(239, 201, 74, 0.12);
+.legacy-import-card > summary::-webkit-details-marker {
+  display: none;
 }
 
-.legacy-import-copy .legacy-installed-note {
-  color: #276c4a;
-  font-weight: 780;
+.legacy-import-card > summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  flex-shrink: 0;
+  margin: 0 0.25rem 0.2rem 0.2rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.legacy-import-card[open] > summary::after {
+  transform: rotate(225deg);
+  margin-block: 0.2rem 0;
+}
+
+.legacy-import-card > summary small {
+  margin-left: auto;
+  padding: 0.2rem 0.48rem;
+  border-radius: 999px;
+  background: #205548;
+  color: var(--paper-strong);
+  white-space: nowrap;
+  font-size: 0.68rem;
 }
 
 .legacy-import-actions {
   display: grid;
-  align-content: start;
-  gap: 0.65rem;
-  min-width: 0;
+  gap: 0.7rem;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0 0.85rem 0.9rem;
+  font-size: 0.81rem;
+  line-height: 1.5;
+}
+
+.legacy-import-actions > p,
+.legacy-steps {
+  margin: 0;
+}
+
+.legacy-steps {
+  padding-left: 1.2rem;
+}
+
+.legacy-steps li + li {
+  margin-top: 0.4rem;
+}
+
+.legacy-steps a {
+  color: #205548;
+  font-weight: 800;
+  text-underline-offset: 0.13em;
+}
+
+.legacy-safety-note {
+  color: var(--ink-soft);
+  font-size: 0.74rem;
+}
+
+.legacy-installed-note {
+  margin: 0.7rem 0 0;
+  color: #205548;
+  font-size: 0.8rem;
+  font-weight: 740;
+}
+
+.legacy-paste textarea {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.6rem;
+  font-size: 1rem;
+  resize: vertical;
+  border: 1px solid var(--ink-soft);
+  border-radius: 8px;
+  background: var(--paper-strong);
+  color: var(--ink);
+}
+
+.legacy-file-button small {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--ink-soft);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.legacy-counts {
+  margin: 0.5rem 0;
+  font-weight: 760;
+}
+
+.legacy-file-details {
+  margin-top: 0.55rem;
 }
 
 .legacy-file-button,
@@ -808,20 +884,20 @@ a {
   min-height: 44px;
   padding: 0.65rem 0.8rem;
   border-radius: 10px;
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 830;
 }
 
 .legacy-file-button {
-  border: 1px solid rgba(23, 33, 30, 0.18);
+  border: 1px dashed #507366;
   background: var(--paper-strong);
   color: var(--ink);
 }
 
 .legacy-install-button {
   width: 100%;
-  border: 1px solid #77241e;
-  background: var(--red);
+  border: 1px solid #184639;
+  background: #205548;
   color: white;
 }
 
@@ -2680,14 +2756,9 @@ button:not(.board-cell):hover:not(:disabled),
     grid-template-areas:
       "hero"
       "library"
-      "utility"
-      "legacy";
+      "utility";
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-  }
-
-  .legacy-import-card {
-    grid-template-columns: minmax(0, 1fr);
   }
 
   .home-brand {
@@ -2729,8 +2800,7 @@ button:not(.board-cell):hover:not(:disabled),
   }
 
   .level-library,
-  .home-utility,
-  .legacy-import-card {
+  .home-utility {
     border-radius: 18px;
   }
 
