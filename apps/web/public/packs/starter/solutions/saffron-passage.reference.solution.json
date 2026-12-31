@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:saffron-passage:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:b71a4201b97d8d573a55e9ad6bdb097cddaf8b0be4e8ccbd1cec2a72d9087307",
+  "puzzleId": "starter:saffron-passage",
+  "puzzleHash": "sha256:d26549cfa95cae6fca4c7796756a534dfb52719189ca14d33d32840d5544baf6",
+  "title": "Saffron Passage reference solution",
+  "tracks": [
+    {
+      "x": 1,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T09:07:54-06:00"
+  },
+  "metrics": {
+    "trackCells": 7,
+    "segmentCount": 7,
+    "ticks": 9
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Saffron Passage layout."
+  }
+}

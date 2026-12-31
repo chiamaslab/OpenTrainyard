@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:purple-press",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:aa207d8a1b17a1989e6df8b451c2babca6edea30f412001cd093e6fb43cd8abd",
+  "title": "Purple Press",
+  "description": "Press three synchronized red-blue pairs into a quota of three purple trains.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "colour-works",
+    "mixing",
+    "merging",
+    "queued-trains",
+    "purple",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 2,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "red",
+        "red",
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 4,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "blue",
+        "blue",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "purple",
+        "purple",
+        "purple"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Purple Press layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

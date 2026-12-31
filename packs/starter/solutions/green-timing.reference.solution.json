@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:green-timing:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:d51f98f732b9d89470cdec15d25406acc5a7323a7f944fa4c2b9b1b9be958fd3",
+  "puzzleId": "starter:green-timing",
+  "puzzleHash": "sha256:afa5456ba12755c6eee7c658f5f962abb9b5447aee5ed06ca0e2aaeba0007aac",
+  "title": "Green Timing reference solution",
+  "tracks": [
+    {
+      "x": 1,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "right"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T18:15:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 13,
+    "segmentCount": 14,
+    "ticks": 10
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T18:15:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Green Timing layout."
+  }
+}

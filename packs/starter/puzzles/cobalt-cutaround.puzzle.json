@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:cobalt-cutaround",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:3583dace7ffd37ff573d99b85b0f6e23e6208b7f77a9323e7310de25999f99cd",
+  "title": "Cobalt Cutaround",
+  "description": "Take one blue train around the first rock wall.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "curves",
+    "colors",
+    "rocks",
+    "chapter-trackwork"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 4
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Cobalt Cutaround layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

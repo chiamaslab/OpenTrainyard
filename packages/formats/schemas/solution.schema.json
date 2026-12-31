@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "solution.schema.json",
+  "title": "OpenTrainyard Solution",
+  "description": "Sparse player track and expected outcome for one exact Puzzle revision.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "ruleset",
+    "contentHash",
+    "puzzleId",
+    "puzzleHash",
+    "tracks",
+    "outcome",
+    "metrics",
+    "license",
+    "provenance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset"
+    },
+    "contentHash": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "puzzleId": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "puzzleHash": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "tracks": {
+      "type": "array",
+      "maxItems": 49,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/trackCell"
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "verification"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "won",
+            "crashed",
+            "incomplete"
+          ]
+        },
+        "verification": {
+          "type": "string",
+          "enum": [
+            "engine",
+            "manual-trace",
+            "imported-claim",
+            "unverified"
+          ]
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trackCells",
+        "segmentCount"
+      ],
+      "properties": {
+        "trackCells": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 49
+        },
+        "segmentCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 98
+        },
+        "ticks": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "license": {
+      "$ref": "common.schema.json#/$defs/license"
+    },
+    "provenance": {
+      "$ref": "common.schema.json#/$defs/provenance"
+    },
+    "legacyRaw": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/legacyRaw"
+      }
+    }
+  },
+  "$defs": {
+    "segment": {
+      "type": "array",
+      "enum": [
+        [
+          "left",
+          "top"
+        ],
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "top",
+          "right"
+        ],
+        [
+          "left",
+          "bottom"
+        ],
+        [
+          "left",
+          "right"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ]
+    },
+    "trackCell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "segments",
+        "active"
+      ],
+      "properties": {
+        "x": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "y": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "segments": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/segment"
+          }
+        },
+        "active": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "segments": {
+                "type": "array",
+                "maxItems": 1
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "active": {
+                "const": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

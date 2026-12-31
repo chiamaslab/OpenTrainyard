@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:tricolor-slalom:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:af36ea38afd1189a90543033ebbfdbe3c9e544f3ccb8d8a90722c2773646ca23",
+  "puzzleId": "starter:tricolor-slalom",
+  "puzzleHash": "sha256:fdf68d10da75cf0c643ce3797a1190a226bf9119cf9bb62fa935e2d667f933e8",
+  "title": "Tricolor Slalom reference solution",
+  "tracks": [
+    {
+      "x": 1,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 6,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 6,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T09:07:54-06:00"
+  },
+  "metrics": {
+    "trackCells": 15,
+    "segmentCount": 15,
+    "ticks": 7
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Tricolor Slalom layout."
+  }
+}

@@ -1,0 +1,109 @@
+OpenTrainyard
+=============
+
+Source and development
+https://github.com/chiamaslab/OpenTrainyard
+
+OpenTrainyard is an independent railway puzzle game inspired by Matt Rix's
+Trainyard (https://trainyard.ca/). It continues the OpenTrainyard project
+started by Michele Tasca (https://github.com/micoloth/OpenTrainyard).
+This unofficial project does not claim affiliation with or endorsement
+by the creators of Trainyard.
+
+OpenTrainyard contributors dedicate their original work on the web app,
+rules engine and Starter Yard puzzles to the public domain under CC0 1.0
+Universal, to the extent they hold the relevant rights.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The included starter pack contains 42 original puzzles. Its manifest at
+packs/starter/manifest.json records the authorship and license of each
+file. Legacy Trainyard puzzle packs, artwork and audio are excluded.
+Third-party software and trademarks retain their respective terms.
+
+MIT License
+===========
+
+React 19.2.8, React DOM 19.2.8 and Scheduler 0.27.0
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Vite 8.1.5 browser helpers
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Rust standard library
+Copyright (c) The Rust Project Contributors
+Copyright (c) The Rust Project Developers (https://thanks.rust-lang.org)
+
+cfg-if 1.0.4, wasm-bindgen, wasm-bindgen-macro, wasm-bindgen-macro-support
+and wasm-bindgen-shared 0.2.126
+Copyright (c) 2014 Alex Crichton
+
+memchr 2.8.3
+Copyright (c) 2015 Andrew Gallant
+
+bumpalo 3.20.3
+Copyright (c) 2019 Nick Fitzgerald
+
+Other Rust dependencies and build tools covered by these MIT terms include
+itoa 1.0.18, once_cell 1.21.4, proc-macro2 1.0.107, quote 1.0.47,
+rustversion 1.0.23, serde, serde_core and serde_derive 1.0.229,
+serde_json 1.0.151, syn 2.0.119 and 3.0.3, unicode-ident 1.0.24 and
+zmij 1.0.23. The Unicode terms below also apply to Unicode data.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2023 Unicode, Inc.
+Copyright © 1991-2024 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.

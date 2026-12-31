@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:scissor-school",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:39567679c71bb9c477b282ab2dde21a930f5f1a3070840831f5dd52fd58fec2d",
+  "title": "Scissor School",
+  "description": "Send one red train through the scissors to make two matching red trains.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "splitters",
+    "scissors",
+    "multi-train",
+    "chapter-scissor-yard"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 1,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "splitter",
+      "x": 3,
+      "y": 3,
+      "inputSide": "left"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T16:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Scissor School layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

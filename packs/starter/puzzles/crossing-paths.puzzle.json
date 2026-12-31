@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:crossing-paths",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:49a32a5997d05886aa3e15dbf13abf337c8d217e51fe00d053f30e3fdc0705b5",
+  "title": "Crossing Paths",
+  "description": "Draw a second route through the center tile to make a passive crossing.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "crossings",
+    "multi-train",
+    "chapter-trackwork"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T12:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Crossing Paths layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

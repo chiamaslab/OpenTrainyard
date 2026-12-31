@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:orange-descent:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:4c3a9876ab4470a0f316d56a7dee839468b34f20daddc468953aa6ec8b2c9108",
+  "puzzleId": "starter:orange-descent",
+  "puzzleHash": "sha256:c44358e77f104959c271b3828158d83242aec0c52ef3b432dd4e559508b2af44",
+  "title": "Orange Descent reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T21:10:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 5,
+    "segmentCount": 6,
+    "ticks": 6
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T21:10:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Orange Descent layout."
+  }
+}

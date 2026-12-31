@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:red-reunion",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:111edd36182cf917ebf5fc061a13ba8ed438de7d6d790360cf6071ccda741ac3",
+  "title": "Red Reunion",
+  "description": "Join two red trains onto one eastbound rail. Two become one without changing color.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "multi-train",
+    "chapter-confluence"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 4,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T13:10:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Red Reunion layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:twin-shears:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:3a92ba8bba8ba7477d3f6c32f549017be9ece7f2810364f10d8a8705902980b9",
+  "puzzleId": "starter:twin-shears",
+  "puzzleHash": "sha256:3558c71930d10cb7ecd8f1ab851d57f32e272e4a8bcbc4552209e9354eddb534",
+  "title": "Twin Shears reference solution",
+  "tracks": [
+    {
+      "x": 4,
+      "y": 1,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ],
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T22:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 8,
+    "segmentCount": 9
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Twin Shears layout."
+  }
+}

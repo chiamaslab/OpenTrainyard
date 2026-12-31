@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:mirror-recipes",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:9dccb9e97e6db8a2a6ea86313c78768f2c889f0d1fe490c415097d34cc216a5b",
+  "title": "Mirror Recipes",
+  "description": "Synchronize two independent ingredient pairs to make green above and orange below.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "mixing",
+    "merging",
+    "synchronization",
+    "multi-train",
+    "colors",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 1,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 2,
+      "y": 3,
+      "direction": "top",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 6,
+      "y": 5,
+      "direction": "left",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 4,
+      "y": 3,
+      "direction": "bottom",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 1,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "green"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 0,
+      "y": 5,
+      "acceptedSides": [
+        "right"
+      ],
+      "required": [
+        "orange"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Mirror Recipes layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

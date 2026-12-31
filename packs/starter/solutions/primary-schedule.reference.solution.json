@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:primary-schedule:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:56caf38397fbaccc3b59b5f5ec97fecb558578a6031d86755b284388809a016b",
+  "puzzleId": "starter:primary-schedule",
+  "puzzleHash": "sha256:47ea6f17c6a8d56d94a527fe5b704b9f27c35caac5a932e9a1c66e8fc3046d42",
+  "title": "Primary Schedule reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ],
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T18:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 4,
+    "segmentCount": 5,
+    "ticks": 7
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T18:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Primary Schedule layout."
+  }
+}

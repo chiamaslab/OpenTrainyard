@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:two-tone-turnout:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:0532ffd69953716c3c95944a532bb33ad3a446a4c78a61ccee2d5b841c7b18bd",
+  "puzzleId": "starter:two-tone-turnout",
+  "puzzleHash": "sha256:51e0b55ed5b6629291cd358dee664bdbb7e142026f5c6bf30e32c72605e33a61",
+  "title": "Two-Tone Turnout reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "top"
+        ],
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T22:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 4,
+    "segmentCount": 5,
+    "ticks": 6
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Two-Tone Turnout layout."
+  }
+}

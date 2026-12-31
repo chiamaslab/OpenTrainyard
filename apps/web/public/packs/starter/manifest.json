@@ -1,0 +1,2531 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:pack",
+  "version": "1.12.0",
+  "compatibleRulesets": [
+    "classic@1"
+  ],
+  "files": [
+    {
+      "path": "collections/beginner.collection.json",
+      "documentType": "collection",
+      "mediaType": "application/json",
+      "id": "starter:beginner",
+      "sha256": "sha256:5bb670039be8a31f753dd20fdbb8d22aac63727138af1a54047a1d607fa91f8a",
+      "byteLength": 14593,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "collection curator"
+          }
+        ],
+        "sources": [],
+        "statement": "Original collection authored for the clean-room OpenTrainyard starter pack."
+      }
+    },
+    {
+      "path": "catalog.json",
+      "documentType": "asset",
+      "mediaType": "application/json",
+      "id": "starter:runtime-catalog",
+      "sha256": "sha256:b7a4796e1eac2a2495ce239da73b154c2d10fbb531c73e5ff45510cf14ac1cc0",
+      "byteLength": 88401,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "generated",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "catalog generator"
+          }
+        ],
+        "sources": [],
+        "statement": "Deterministic browser catalog generated from cleared starter puzzle records."
+      }
+    },
+    {
+      "path": "puzzles/first-delivery.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:first-delivery",
+      "sha256": "sha256:fa11d77e299b97d827e6344c25493038a570e97a147f35a2bc7cd1dfcb8a3b92",
+      "byteLength": 1380,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-29T20:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room First Delivery puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/first-delivery.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:first-delivery:reference",
+      "sha256": "sha256:095ba74d15e2965908a857e433f1cd2298e630e5b8a2cf8291ee5bc6a7abdd36",
+      "byteLength": 2163,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-29T20:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original First Delivery reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/main-line.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:main-line",
+      "sha256": "sha256:07adbd84a84c4d1b7e78902767d005070e11b0f16b289c00f6b069742d64d5d6",
+      "byteLength": 1380,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Main Line puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/main-line.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:main-line:reference",
+      "sha256": "sha256:c16f8661c5ef8391886cad236b218fc09dc7c60e8fbf454ad1763456ef6e992c",
+      "byteLength": 1855,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Main Line reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/westbound-return.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:westbound-return",
+      "sha256": "sha256:71e30598ee5c5e84beafe6643617fbad097127202fb7662f7ee27ea12b09719d",
+      "byteLength": 1411,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Westbound Return puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/westbound-return.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:westbound-return:reference",
+      "sha256": "sha256:7e29cb70d9056139efec38d9e8225483691765bc89bc043ceed9f8267d958255",
+      "byteLength": 2171,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Westbound Return reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/double-dispatch.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:double-dispatch",
+      "sha256": "sha256:bc9f418fad03421dcf9db2e1629d046a7cae56fd7c9a5d9c94c0f6aadbd71348",
+      "byteLength": 1715,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T02:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Double Dispatch puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/double-dispatch.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:double-dispatch:reference",
+      "sha256": "sha256:83b3dae496cdf7485a3516990dc511470c4f70fe0bf1ef708c14ed2e565a6ae9",
+      "byteLength": 2312,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T02:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Double Dispatch reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/cobalt-cutaround.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:cobalt-cutaround",
+      "sha256": "sha256:180f39c085e94d98959ab2fc488f984215aa5e248c1eb276e8a354bf8c1b9c3f",
+      "byteLength": 1585,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cobalt Cutaround puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/cobalt-cutaround.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:cobalt-cutaround:reference",
+      "sha256": "sha256:8a1f33424d863490a702f9b48ff1ecc62d6c2bdcb606275ccb89dbc72a5259a8",
+      "byteLength": 2171,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Cobalt Cutaround reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/saffron-passage.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:saffron-passage",
+      "sha256": "sha256:98149dd1ee0faa49959135a8348f0f1898b2b9c37cb7a7bc25c090d6159eb309",
+      "byteLength": 1785,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Saffron Passage puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/saffron-passage.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:saffron-passage:reference",
+      "sha256": "sha256:2802b25831be9c45e400ecd41923bb118507ed46256ea027c7f81f5bfd19720c",
+      "byteLength": 2167,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Saffron Passage reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/tricolor-slalom.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:tricolor-slalom",
+      "sha256": "sha256:f0057147fe3c724b6a3606b8abd0dfbd0655e0b17355a63030eb8f97746fd1cd",
+      "byteLength": 2205,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Tricolor Slalom puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/tricolor-slalom.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:tricolor-slalom:reference",
+      "sha256": "sha256:493878adde95045ea0f0a6fe988ed3f4782cc6e8de0b0146534c36d4b5a4cc91",
+      "byteLength": 3321,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Tricolor Slalom reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/crossing-paths.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:crossing-paths",
+      "sha256": "sha256:4aeebca3367ea6462c2fa9f021bed367697c070c28ecc280ac04024242adca77",
+      "byteLength": 1696,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Crossing Paths puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/crossing-paths.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:crossing-paths:reference",
+      "sha256": "sha256:7bd57c1e93924968fdadd6536bd6fd7964c190ea82573c729359486619def0e7",
+      "byteLength": 1932,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Crossing Paths reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/cross-town.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:cross-town",
+      "sha256": "sha256:b95929ef0608c7b2d151cf6b0877ccec46bb18ac094d6b1cd1d6fb6e5a0d12e7",
+      "byteLength": 1430,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cross Town puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/cross-town.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:cross-town:reference",
+      "sha256": "sha256:b46bb9578dd9049ec5b79ca38388f8ac253749c3c5448d4ae59fd55ce79e230d",
+      "byteLength": 2148,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Cross Town reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/signal-steps.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:signal-steps",
+      "sha256": "sha256:19408276e5351408c0924c01ad89cf8cf2e16d4fd35c0d4135c8413aecfdbefe",
+      "byteLength": 1485,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Signal Steps puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/signal-steps.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:signal-steps:reference",
+      "sha256": "sha256:7c08776cd2b4ab062571580f6ab0dcc7eb41effbca3ee84127c807a6fe76258e",
+      "byteLength": 2154,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Signal Steps reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/alternating-junction.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:alternating-junction",
+      "sha256": "sha256:fb8a18c53bb3ac882e48b7b72edd7f5871fd357d379f50cc559bd95da51d5543",
+      "byteLength": 1613,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Alternating Junction puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/alternating-junction.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:alternating-junction:reference",
+      "sha256": "sha256:4deaf05e7f1af6563a4242e6e153cf38e8c577a58983916e55f709768df69361",
+      "byteLength": 1811,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Alternating Junction reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/two-tone-turnout.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:two-tone-turnout",
+      "sha256": "sha256:fa7197e5c968425f6431b15f8be09afb913a71ace61c24d5821cd54157e65271",
+      "byteLength": 1609,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Two-Tone Turnout puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/two-tone-turnout.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:two-tone-turnout:reference",
+      "sha256": "sha256:3716eee34fdab3b214a7a8eb92d8077df8eb80e5ee3d62e83153dcac4abbcc7f",
+      "byteLength": 1795,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Two-Tone Turnout reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/branching-yard.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:branching-yard",
+      "sha256": "sha256:09c0114bf49da37d4af32aeff123de09e91296f1ea021348743220d586aa036b",
+      "byteLength": 1994,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Branching Yard puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/branching-yard.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:branching-yard:reference",
+      "sha256": "sha256:dc3429b57af6097ecf9c6b859ef6aa563e890f88d7e2c9168da98220bf9d60b0",
+      "byteLength": 2564,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Branching Yard reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/rockline-manifest.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:rockline-manifest",
+      "sha256": "sha256:11185d5f7a5bc1734196ce57036186193b2ddb6b94a2deb10a9568996f2030fb",
+      "byteLength": 2540,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Rockline Manifest puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/rockline-manifest.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:rockline-manifest:reference",
+      "sha256": "sha256:4b58baee5c69d28d8d2c91ec94b6eb118b7a3c5587bb4fd5d418723650c83d3e",
+      "byteLength": 3474,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Rockline Manifest reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/red-reunion.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:red-reunion",
+      "sha256": "sha256:200bee0a6c9f53c46d29a495f4fa2020b0f8cdc283322731998b343e3979733e",
+      "byteLength": 1565,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Reunion puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/red-reunion.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:red-reunion:reference",
+      "sha256": "sha256:e146b5d0da2676142f3a9341bacf0ca3d143b016efcf62db0a5fa9494cdbe824",
+      "byteLength": 2064,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Red Reunion reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/red-delay.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:red-delay",
+      "sha256": "sha256:b4ce94d77bd75646bb7ea627ad7da926262df8362d791e0e59a9590efe955a11",
+      "byteLength": 1594,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Delay puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/red-delay.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:red-delay:reference",
+      "sha256": "sha256:c310288c95dba3fb351f70461711370e751df36e4f0823a5ff2ba3df02fea1aa",
+      "byteLength": 2403,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Red Delay reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/crossing-count.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:crossing-count",
+      "sha256": "sha256:f26defafa5dfdc814a4adbeeeb6b56a8a84ba589380c14e7a20c597eb00c1946",
+      "byteLength": 1726,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Crossing Count puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/crossing-count.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:crossing-count:reference",
+      "sha256": "sha256:727a526afba804ed5ce87d9032d308bbfdb4c996ebd97b2d0aa0f5497c80ece8",
+      "byteLength": 2364,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Crossing Count reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/rockbeat.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:rockbeat",
+      "sha256": "sha256:8b88ce8d0608e0a42ab2bf317e927467b17e249fba62813733f0fc588490cab1",
+      "byteLength": 1820,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Rockbeat puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/rockbeat.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:rockbeat:reference",
+      "sha256": "sha256:1f070444391949d835cb1e4d208d80428dfe9a4ccf41c0632c0d155d66a5dd8a",
+      "byteLength": 2774,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Rockbeat reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/triple-reunion.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:triple-reunion",
+      "sha256": "sha256:978c0e8e7b8da6fc9a55d0d418dcdc243080accd32c6ef918ffd3e2e4edeae9d",
+      "byteLength": 1725,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Triple Reunion puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/triple-reunion.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:triple-reunion:reference",
+      "sha256": "sha256:3b124a74499eed725566147f3c6a461b2df167f7d72183a284a16be1354bdf8b",
+      "byteLength": 2838,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Triple Reunion reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/choose-the-join.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:choose-the-join",
+      "sha256": "sha256:d17f8c7e98521ab2a49333d86516f905871fbd62fdfbc92b3eaa6bb5103ac1f0",
+      "byteLength": 2171,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Choose the Join puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/choose-the-join.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:choose-the-join:reference",
+      "sha256": "sha256:768d2eee5bc4af0c8de599c60d1c3988da9acc66334dc41513303b52c4a9f13f",
+      "byteLength": 3331,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Choose the Join reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/red-conveyor.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:red-conveyor",
+      "sha256": "sha256:8679c144de2f6add628158ebeb55dfae5eb34d8f560c856e08f86bc06f42d976",
+      "byteLength": 1676,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Conveyor puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/red-conveyor.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:red-conveyor:reference",
+      "sha256": "sha256:e45f67f0c2949707d890207d32e54d66a0810389226b97cb56a22b7b46097751",
+      "byteLength": 2357,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Red Conveyor reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/green-junction.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:green-junction",
+      "sha256": "sha256:9b59dd8b105c8fb867bd6810b6ef49c4bb63b2be4ea93839af6cb35fb86967e3",
+      "byteLength": 1581,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:05:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Junction puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/green-junction.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:green-junction:reference",
+      "sha256": "sha256:a627bbde3e35200b189be423a5545dc24611f4008c96227c0421675a560e34f1",
+      "byteLength": 2221,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:05:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Green Junction reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/orange-descent.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:orange-descent",
+      "sha256": "sha256:0aa79e850650d37addb195e4b30d2c004e37c08eea59c0964a2da0454300dd7f",
+      "byteLength": 1606,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Orange Descent puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/orange-descent.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:orange-descent:reference",
+      "sha256": "sha256:1640affe91f4559e2c9c1e8018fe148203e6e78ab8d20a150da13ed460d96991",
+      "byteLength": 1932,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Orange Descent reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/purple-confluence.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:purple-confluence",
+      "sha256": "sha256:67a69ac2ed6843a2ec186532d04c1aecb55edb3ab03e8d85e62369a143159817",
+      "byteLength": 1611,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Purple Confluence puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/purple-confluence.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:purple-confluence:reference",
+      "sha256": "sha256:030468920469b001ef5f37a584dee4af846fc78cf663ad4af8afa490a4c4156d",
+      "byteLength": 1799,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Purple Confluence reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/green-timing.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:green-timing",
+      "sha256": "sha256:edd28bc90d56bc6a51c5fc98bc73f56afb3cbfdf66e1d3336fc3463ecc1306b4",
+      "byteLength": 1739,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:15:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Timing puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/green-timing.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:green-timing:reference",
+      "sha256": "sha256:566433fe0bfbcc32d8310c875be03bd70a83cd7446aecef44395998e3738c489",
+      "byteLength": 3081,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:15:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Green Timing reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/purple-press.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:purple-press",
+      "sha256": "sha256:6a5a8b00f41cf630d0de2991a5a9a01c197ef5a48a50c793baeb97b9e511bdb0",
+      "byteLength": 1684,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Purple Press puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/purple-press.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:purple-press:reference",
+      "sha256": "sha256:bd58c20c39791d6024a2493c7150282ed64bc68871fe27eb7bd5fe167b91bd6f",
+      "byteLength": 2357,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Purple Press reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/green-crossing.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:green-crossing",
+      "sha256": "sha256:7f67b986107bd4627ce33f9b5c6c9c0862ece0f9e609cbcf1444cc92ca066b6b",
+      "byteLength": 1773,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Crossing puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/green-crossing.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:green-crossing:reference",
+      "sha256": "sha256:46342773f2a9e6df48769392033cd5a322264e76200c0cb1983ba28bce484559",
+      "byteLength": 2493,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Green Crossing reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/orange-companion.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:orange-companion",
+      "sha256": "sha256:7213f2942ae4cf52259c96dee84e6b5367972e82aa0cc9de79434ae4c49e3d65",
+      "byteLength": 1744,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Orange Companion puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/orange-companion.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:orange-companion:reference",
+      "sha256": "sha256:a82e14d2d35b46a9d593d54de7f941a0c710c17a714773631f35144d8da75433",
+      "byteLength": 2990,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Orange Companion reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/mirror-recipes.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:mirror-recipes",
+      "sha256": "sha256:ef95c9a9d1802573e3f6eddaca6e3b4031ae748cfda345242221b7b014d91909",
+      "byteLength": 2023,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Mirror Recipes puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/mirror-recipes.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:mirror-recipes:reference",
+      "sha256": "sha256:701b3ba6cad0345cb470e53d2b7a0f43b7d1c65dbdbd295863a66bf093181d6a",
+      "byteLength": 2983,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Mirror Recipes reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/primary-schedule.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:primary-schedule",
+      "sha256": "sha256:49cbe55f7b9abb3284cb0f8d2cc49366373f6e27efd38f762ed7c03450db2934",
+      "byteLength": 1735,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Primary Schedule puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/primary-schedule.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:primary-schedule:reference",
+      "sha256": "sha256:9775ab275bdeafae5846a6ac2b0fb2e178b07f114647a0ce8bc514207134cc6d",
+      "byteLength": 1795,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Primary Schedule reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/blue-wash.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:blue-wash",
+      "sha256": "sha256:b3838793e79eb4718e58d1b3e8b45c063e4145bfd03ea8c9f21234fe9495bd30",
+      "byteLength": 1545,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Blue Wash puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/blue-wash.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:blue-wash:reference",
+      "sha256": "sha256:3f03ff259dc57bc20a8810e652d3a205eaa8b616c9cee9c59152a562b006c778",
+      "byteLength": 1407,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Blue Wash reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/cobalt-paint-turn.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:cobalt-paint-turn",
+      "sha256": "sha256:e0542393bac9de1503a3ffb3a603dbdec19ffa70920cdecdc2ae3d4295fb617e",
+      "byteLength": 1603,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cobalt Paint Turn puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/cobalt-paint-turn.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:cobalt-paint-turn:reference",
+      "sha256": "sha256:03f9d03a5fad77336baeb81e226bdf19050e9af58a74dbbe27b2968500e915d6",
+      "byteLength": 1743,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Cobalt Paint Turn reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/brush-and-blend.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:brush-and-blend",
+      "sha256": "sha256:d0f9d05d835a9eb7f94109321e3ab26ea0e25f7463496f8f90fcfdb5568acbd6",
+      "byteLength": 1736,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Brush and Blend puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/brush-and-blend.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:brush-and-blend:reference",
+      "sha256": "sha256:8546f9d6c520a273cb1544dec1c242ec3bd6848d71eb7e831f7a83ade8ead878",
+      "byteLength": 2353,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Brush and Blend reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/shared-brush.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:shared-brush",
+      "sha256": "sha256:7fc240f41ee88b53956a57db2e997c920712eb13c33530b3be2487721fa03410",
+      "byteLength": 1841,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Shared Brush puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/shared-brush.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:shared-brush:reference",
+      "sha256": "sha256:8cab2fb5957cf9afb0cd40c4ae43aaf6ba5824e0d651f0d2a88dea413ec940e3",
+      "byteLength": 2195,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Shared Brush reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/palette-wall.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:palette-wall",
+      "sha256": "sha256:76abe5b8d84ed52b5e25bff760387cf5f83bdfafb02b779b967d44d6160a759f",
+      "byteLength": 2355,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Palette Wall puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/palette-wall.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:palette-wall:reference",
+      "sha256": "sha256:3b23a179fcc25b5a256ec46a8b849b23e907533dc7b4448ca55b7d0858d29d15",
+      "byteLength": 2573,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Palette Wall reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/tangerine-fork.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:tangerine-fork",
+      "sha256": "sha256:235daaecdd981f3c9b3d06dea33adf9f8389cee5e48d181555411c6fbd2b2d64",
+      "byteLength": 1738,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Tangerine Fork puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/tangerine-fork.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:tangerine-fork:reference",
+      "sha256": "sha256:59738630d2ced4b6e2bd3b4bd7f97a08b595288c2de0a02bd9b1eabf6433b321",
+      "byteLength": 1587,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Tangerine Fork reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/scissor-school.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:scissor-school",
+      "sha256": "sha256:bf00cfdc9316be3c0c9a18bf3c9302c65202955d151568341a3377a8a299df1d",
+      "byteLength": 1678,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T16:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Scissor School puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/scissor-school.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:scissor-school:reference",
+      "sha256": "sha256:cce61caf8d7be95725021d0c811226b3a2a2e11faa17c15f56d85f9678a56b7a",
+      "byteLength": 1587,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T16:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Scissor School reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/forked-queue.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:forked-queue",
+      "sha256": "sha256:ded72db5cf90714d56313a4819defd040d700041175e5b3aa3f1ed172662ebfb",
+      "byteLength": 1789,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Forked Queue puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/forked-queue.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:forked-queue:reference",
+      "sha256": "sha256:fe7d6aca30dab280e029548a1c9cd797eb14ee750249fbf6f6809b7e8f59b0fc",
+      "byteLength": 1995,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Forked Queue reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/twin-shears.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:twin-shears",
+      "sha256": "sha256:31444f68449c6f772d96b3d15dfc4ae636022890753e4bc65491d7e4da50d82c",
+      "byteLength": 2256,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Twin Shears puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/twin-shears.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:twin-shears:reference",
+      "sha256": "sha256:290127ba8aee4f54000ff29c10b8bae676456c622954218794fcf37b16de1c2c",
+      "byteLength": 2336,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Twin Shears reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/split-and-blend.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:split-and-blend",
+      "sha256": "sha256:af7fc727ee9194343a80c1e30ec749e546c29c4e582602c4e4c0bbea61a604a7",
+      "byteLength": 1881,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Split and Blend puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/split-and-blend.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:split-and-blend:reference",
+      "sha256": "sha256:64582ed9630e9f7fc62f5b689bd25f72a207cf159162f201c7c02431ea02dfa8",
+      "byteLength": 2351,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Split and Blend reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/second-pass.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:second-pass",
+      "sha256": "sha256:7ca04bb510596acb33c36a8964aa4a531f29ca5a963b1428958c2b51bd7a5c85",
+      "byteLength": 1730,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Second Pass puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/second-pass.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:second-pass:reference",
+      "sha256": "sha256:1cb6793c821b4fec4f109625fb94324d1c000a7c772cde863fc0d3f25e6b5b31",
+      "byteLength": 3747,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Second Pass reference solution generated from the cleared starter authoring sources."
+      }
+    },
+    {
+      "path": "puzzles/stone-shears.puzzle.json",
+      "documentType": "puzzle",
+      "mediaType": "application/json",
+      "id": "starter:stone-shears",
+      "sha256": "sha256:1376d74de9cf07286b098650a8520149409264a9a7c3105e88d4d8a11bd1635b",
+      "byteLength": 2132,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Stone Shears puzzle generated from the cleared starter CSV."
+      }
+    },
+    {
+      "path": "solutions/stone-shears.reference.solution.json",
+      "documentType": "solution",
+      "mediaType": "application/json",
+      "id": "starter:stone-shears:reference",
+      "sha256": "sha256:2f75fb116dae557a17a547049762a3291cd8a32dceef3a18afd81950a845754e",
+      "byteLength": 2717,
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "solution author"
+          }
+        ],
+        "sources": [],
+        "statement": "Original Stone Shears reference solution generated from the cleared starter authoring sources."
+      }
+    }
+  ],
+  "contentHash": "sha256:430324784f6622111f8843fb08c8ae8abc619a9762fd3d7da6cce5830933fa86",
+  "title": "OpenTrainyard Starter Pack",
+  "description": "Forty-two original clean-room railway puzzles across six chapters, including routing, queued dispatch, confluence, color mixing, painters, scissors, reference solutions, and their generated browser catalog.",
+  "entryCollectionIds": [
+    "starter:beginner"
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T00:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "pack maintainer"
+      }
+    ],
+    "sources": [],
+    "statement": "This pack contains only original OpenTrainyard JSON generated from a cleared authoring CSV; no original Trainyard art, audio, puzzle data, or solution data is included."
+  }
+}

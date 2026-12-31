@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:palette-wall",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:1f4840cab639d9457850411cfa823824fb7bc8dfe5836e1d700bf8f23811f9b7",
+  "title": "Palette Wall",
+  "description": "Use two differently oriented painters to route blue and yellow trains along opposite sides of a rock wall.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "painters",
+    "rocks",
+    "multi-train",
+    "colors",
+    "chapter-paint-shops"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 1,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 6,
+      "y": 5,
+      "direction": "left",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 2,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 0,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "kind": "painter",
+      "x": 2,
+      "y": 1,
+      "segment": [
+        "left",
+        "bottom"
+      ],
+      "color": "blue"
+    },
+    {
+      "kind": "painter",
+      "x": 4,
+      "y": 5,
+      "segment": [
+        "top",
+        "right"
+      ],
+      "color": "yellow"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Palette Wall layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

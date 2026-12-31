@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:double-dispatch:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:ce950036f7e08df717105b88dc0b28e111ccd261b80b57203372338b37b42fd4",
+  "puzzleId": "starter:double-dispatch",
+  "puzzleHash": "sha256:50fb40ddcc0d4c0bbe8e525613614cc7b53077bf7f3abc089f665a30ff6ab471",
+  "title": "Double Dispatch reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T02:00:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 8,
+    "segmentCount": 8,
+    "ticks": 7
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T02:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Double Dispatch layout."
+  }
+}

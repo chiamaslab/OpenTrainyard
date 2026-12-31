@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:red-delay:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:cbc661d005e20de3b4050de4600e94c9946e90d15799a54ff4437834034897c1",
+  "puzzleId": "starter:red-delay",
+  "puzzleHash": "sha256:971404b23cfe38c9b0bbaa4e24fa652b0d752f27a853b7fd88fcbaff64540166",
+  "title": "Red Delay reference solution",
+  "tracks": [
+    {
+      "x": 1,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ],
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T21:00:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 8,
+    "segmentCount": 10,
+    "ticks": 8
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T21:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Red Delay layout."
+  }
+}

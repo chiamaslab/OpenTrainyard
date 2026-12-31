@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:two-tone-turnout",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:51e0b55ed5b6629291cd358dee664bdbb7e142026f5c6bf30e32c72605e33a61",
+  "title": "Two-Tone Turnout",
+  "description": "Let one alternating switch sort a red-blue queue into its matching goals.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "dispatch",
+    "switches",
+    "queued-trains",
+    "colors",
+    "chapter-dispatch"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 1,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "blue"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Two-Tone Turnout layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

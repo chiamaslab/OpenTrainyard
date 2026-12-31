@@ -1,0 +1,54 @@
+{
+  "name": "opentrainyard-web",
+  "version": "0.1.0",
+  "description": "A small, open, mobile-first railway puzzle game.",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "assets:prepare": "node scripts/build-starter-pack.mjs && node scripts/sync-content.mjs && node scripts/generate-app-icons.mjs",
+    "predev": "npm run assets:prepare && npm run content:check",
+    "dev": "vinext dev",
+    "prebuild": "npm run assets:prepare && npm run content:check",
+    "build": "vinext build",
+    "build:pages": "npm run assets:prepare && node --experimental-strip-types scripts/build-pages.mjs",
+    "start": "vinext start",
+    "preview:pwa": "npm run build && vinext start --hostname 127.0.0.1",
+    "content:check": "node scripts/content-check.mjs",
+    "test": "npm run build && node --experimental-strip-types --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
+  },
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@next/eslint-plugin-next": "16.2.12",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.4",
+    "@vitejs/plugin-rsc": "0.5.32",
+    "eslint": "10.8.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.8.0",
+    "react-server-dom-webpack": "19.2.8",
+    "sharp": "0.35.3",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.65.0",
+    "vinext": "0.0.50",
+    "vite": "8.1.5"
+  },
+  "overrides": {
+    "brace-expansion": "5.0.8",
+    "postcss": "8.5.25",
+    "sharp": "0.35.3"
+  },
+  "type": "module"
+}

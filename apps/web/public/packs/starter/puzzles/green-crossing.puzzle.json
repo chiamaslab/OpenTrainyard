@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:green-crossing",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:eabfb225763a3663de8d2fecdc8a11c0723d9123f50b101ac38901734bd80284",
+  "title": "Green Crossing",
+  "description": "Collide blue and yellow at a perpendicular crossing so both departing trains become green.",
+  "difficulty": "expert",
+  "tags": [
+    "starter",
+    "colour-works",
+    "mixing",
+    "crossings",
+    "pass-through-collision",
+    "multi-train",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "green"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "green"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Green Crossing layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

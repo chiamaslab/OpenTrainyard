@@ -1,0 +1,19 @@
+# Build tools and local settings
+target/
+dist/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+.tools/
+.env*
+*.pem
+*.key
+
+# Personal copies of compatibility files and local utilities
+local-archive/
+all_puzzles_clean_ordered.json
+/assets/
+/src/
+/build/
+/ops/

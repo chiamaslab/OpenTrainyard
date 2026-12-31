@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:blue-wash:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:4dc586496ddb74bc91af316285f7b9168317f33b6e7c08aa456e7e18007d6ebf",
+  "puzzleId": "starter:blue-wash",
+  "puzzleHash": "sha256:50808780acebc76b3896abaa5f061bc5bf1c3492be008428319479b4ce90a7da",
+  "title": "Blue Wash reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T22:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 2,
+    "segmentCount": 2
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Blue Wash layout."
+  }
+}

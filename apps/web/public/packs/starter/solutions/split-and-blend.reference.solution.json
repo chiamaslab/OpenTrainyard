@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:split-and-blend:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:c22f418ba03db1ebafdab2c9f0f7bd9d66d7e5962f05d5ac5d35bb7449d5d6af",
+  "puzzleId": "starter:split-and-blend",
+  "puzzleHash": "sha256:fa9cab516125ada7d269e4994b4d61a928a3223b5943484576ff8dc37100d6ca",
+  "title": "Split and Blend reference solution",
+  "tracks": [
+    {
+      "x": 5,
+      "y": 1,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ],
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T22:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 8,
+    "segmentCount": 9
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Split and Blend layout."
+  }
+}

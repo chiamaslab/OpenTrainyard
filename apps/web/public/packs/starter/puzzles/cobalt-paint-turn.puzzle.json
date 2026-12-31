@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:cobalt-paint-turn",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:2e1f8ff1c520757b9aa2d2295757869518551399d61275d77a2654b8cae5111a",
+  "title": "Cobalt Paint Turn",
+  "description": "Route a red train through the blue painter and use its built-in bend to reach the blue goal.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "painters",
+    "colors",
+    "curves",
+    "chapter-paint-shops"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 5,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 1,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "painter",
+      "x": 3,
+      "y": 5,
+      "segment": [
+        "left",
+        "top"
+      ],
+      "color": "blue"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T15:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Cobalt Paint Turn layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

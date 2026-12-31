@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:double-dispatch",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:50fb40ddcc0d4c0bbe8e525613614cc7b53077bf7f3abc089f665a30ff6ab471",
+  "title": "Double Dispatch",
+  "description": "Route red and blue trains from separate START stations into their matching GOAL stations.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "multi-train",
+    "colors",
+    "chapter-trackwork"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 1,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 5,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 1,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "blue"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T02:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Double Dispatch layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:first-delivery:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:980fd1bfc597b9774284a989d554243459625b0b4b8d534ec280d5acac4bc85a",
+  "puzzleId": "starter:first-delivery",
+  "puzzleHash": "sha256:20b3de00f5b4318c2252755d06a7a2840894837b77a76246e07b7f4b8c7c826b",
+  "title": "First Delivery reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 5,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-29T20:00:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 7,
+    "segmentCount": 7,
+    "ticks": 9
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-29T20:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room First Delivery layout."
+  }
+}

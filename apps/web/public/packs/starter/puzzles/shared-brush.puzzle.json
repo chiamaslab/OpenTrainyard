@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:shared-brush",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:3f5258830ea0cb913863edc86112a74dcbe7f6a54e2aff42e241a4785a9d4af7",
+  "title": "Shared Brush",
+  "description": "Paint a four-train queue yellow, then let one switch divide it evenly between two goals.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "painters",
+    "queued-trains",
+    "switches",
+    "colors",
+    "chapter-paint-shops"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red",
+        "blue",
+        "purple",
+        "green"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 0,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "yellow",
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "yellow",
+        "yellow"
+      ]
+    },
+    {
+      "kind": "painter",
+      "x": 2,
+      "y": 3,
+      "segment": [
+        "left",
+        "right"
+      ],
+      "color": "yellow"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Shared Brush layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

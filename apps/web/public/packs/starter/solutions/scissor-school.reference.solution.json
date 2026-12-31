@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:scissor-school:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:aa81482114eda3f180f88f79c12dbd4367be24a5229310f813e3cb2ae402248b",
+  "puzzleId": "starter:scissor-school",
+  "puzzleHash": "sha256:39567679c71bb9c477b282ab2dde21a930f5f1a3070840831f5dd52fd58fec2d",
+  "title": "Scissor School reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T16:30:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 3,
+    "segmentCount": 3,
+    "ticks": 5
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T16:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Scissor School layout."
+  }
+}

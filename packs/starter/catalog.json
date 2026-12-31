@@ -1,0 +1,3565 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:catalog",
+  "ruleset": "classic@1",
+  "collection": {
+    "id": "starter:beginner",
+    "title": "Starter Yard",
+    "description": "A clean-room introduction to routing trains in OpenTrainyard."
+  },
+  "puzzles": [
+    {
+      "schemaVersion": 1,
+      "id": "starter:first-delivery",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:20b3de00f5b4318c2252755d06a7a2840894837b77a76246e07b7f4b8c7c826b",
+      "title": "First Delivery",
+      "description": "Guide one red train around a corner and into its matching goal.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 1,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-29T20:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room First Delivery layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:main-line",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:4637ec006cd5f93242fc289b32576c8bf082664f31a38e3f5e4f1c3d01dba3f9",
+      "title": "Main Line",
+      "description": "Guide one blue train through an offset detour.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "straight",
+        "curves",
+        "colors",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "blue"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Main Line layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:westbound-return",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:159473a64ad1450dab4af70800d12edea68440be6095adf268c2241846bb7139",
+      "title": "Westbound Return",
+      "description": "Turn a yellow train back across the yard and approach from the east.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 5,
+          "y": 5,
+          "direction": "left",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 1,
+          "y": 1,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "yellow"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Westbound Return layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:double-dispatch",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:50fb40ddcc0d4c0bbe8e525613614cc7b53077bf7f3abc089f665a30ff6ab471",
+      "title": "Double Dispatch",
+      "description": "Route red and blue trains from separate START stations into their matching GOAL stations.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "multi-train",
+        "colors",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 1,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "blue"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T02:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Double Dispatch layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:cobalt-cutaround",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:3583dace7ffd37ff573d99b85b0f6e23e6208b7f77a9323e7310de25999f99cd",
+      "title": "Cobalt Cutaround",
+      "description": "Take one blue train around the first rock wall.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "rocks",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 4
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cobalt Cutaround layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:saffron-passage",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:d26549cfa95cae6fca4c7796756a534dfb52719189ca14d33d32840d5544baf6",
+      "title": "Saffron Passage",
+      "description": "Thread one yellow train through a rock-lined middle passage.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "rocks",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 4
+        },
+        {
+          "kind": "rock",
+          "x": 4,
+          "y": 4
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Saffron Passage layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:tricolor-slalom",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:fdf68d10da75cf0c643ce3797a1190a226bf9119cf9bb62fa935e2d667f933e8",
+      "title": "Tricolor Slalom",
+      "description": "Guide red blue and yellow trains around three separate rocks at once.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "multi-train",
+        "rocks",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 5,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 1,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 1,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 5,
+          "y": 3
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Tricolor Slalom layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:crossing-paths",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:49a32a5997d05886aa3e15dbf13abf337c8d217e51fe00d053f30e3fdc0705b5",
+      "title": "Crossing Paths",
+      "description": "Draw a second route through the center tile to make a passive crossing.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "crossings",
+        "multi-train",
+        "chapter-trackwork"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Crossing Paths layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:cross-town",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:404f70216eae3a7ad6bb457d1c2a6879badf51f63e4d05f4b93dae7fb268a7e3",
+      "title": "Cross Town",
+      "description": "Send a red-blue pair south then east along one shared line.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "queued-trains",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red",
+            "blue"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cross Town layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:signal-steps",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:2a354810797ff30701f9f2f70dcaea1ef514e786836864cbf7fdfdbb50997026",
+      "title": "Signal Steps",
+      "description": "Dispatch a yellow-red-blue queue up a compact staircase of curves.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "queued-trains",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "yellow",
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 1,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "yellow",
+            "red",
+            "blue"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T00:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Signal Steps layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:alternating-junction",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:16f0a05ce833c6980232a9bee43170dbdf03ef5142e130ecb376b6f706b8276b",
+      "title": "Alternating Junction",
+      "description": "Give two red trains separate goals with a switch that alternates after each train.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "switches",
+        "queued-trains",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 1,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T12:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Alternating Junction layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:two-tone-turnout",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:51e0b55ed5b6629291cd358dee664bdbb7e142026f5c6bf30e32c72605e33a61",
+      "title": "Two-Tone Turnout",
+      "description": "Let one alternating switch sort a red-blue queue into its matching goals.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "dispatch",
+        "switches",
+        "queued-trains",
+        "colors",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 1,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "blue"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Two-Tone Turnout layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:branching-yard",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:d3fe17d2bb7415e44fbb4758d482c9c682623b217e522927a0e209a2863aee4a",
+      "title": "Branching Yard",
+      "description": "Send three departures through a two-switch tree around the rock gate and into separate goals.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "dispatch",
+        "switches",
+        "queued-trains",
+        "multi-goal",
+        "rocks",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red",
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 0,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 2,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 4
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Branching Yard layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:rockline-manifest",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:edb354291894d4be073c12b09c9d08b1c3d5d125db0b45148afde5b82642868b",
+      "title": "Rockline Manifest",
+      "description": "Deliver three queued manifests through separate rock-lined corridors.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "routing",
+        "curves",
+        "colors",
+        "multi-train",
+        "queued-trains",
+        "rocks",
+        "chapter-dispatch"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "right",
+          "queue": [
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 5,
+          "y": 3,
+          "direction": "left",
+          "queue": [
+            "blue",
+            "yellow",
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "yellow",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 2,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 1,
+          "y": 3,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "blue",
+            "yellow",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 5,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "yellow",
+            "red"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 1,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 5
+        },
+        {
+          "kind": "rock",
+          "x": 5,
+          "y": 4
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T09:07:54-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Rockline Manifest layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:red-reunion",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:111edd36182cf917ebf5fc061a13ba8ed438de7d6d790360cf6071ccda741ac3",
+      "title": "Red Reunion",
+      "description": "Join two red trains onto one eastbound rail. Two become one without changing color.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 4,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Reunion layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:red-delay",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:971404b23cfe38c9b0bbaa4e24fa652b0d752f27a853b7fd88fcbaff64540166",
+      "title": "Red Delay",
+      "description": "Give the nearer red train a detour so both trains reach the combiner together.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "multi-train",
+        "crossings",
+        "synchronization",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Delay layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:crossing-count",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:e0dd89f39e1b2a829185fdbbcf7b0af723d4a97781ba88f4e18ac3b5a4f7f6c2",
+      "title": "Crossing Count",
+      "description": "Keep two red trains separate by letting the shorter route clear the crossing first.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "confluence",
+        "crossings",
+        "timing",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Crossing Count layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:rockbeat",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:8f10faab533eb43a499028a87d7001c7d882761a3a2b7225e5e67302ccb0d4d6",
+      "title": "Rockbeat",
+      "description": "Use the mirrored rock gates to keep two red trains in step before their join.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "confluence",
+        "merging",
+        "rocks",
+        "synchronization",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 1,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 5
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 5
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Rockbeat layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:triple-reunion",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:ceb2b9652077b2088a390fd815556c532e8394652ce8a5471975318bebbbfb05",
+      "title": "Triple Reunion",
+      "description": "Combine two red trains, then synchronize that result with a third red train.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "confluence",
+        "merging",
+        "staged-merging",
+        "synchronization",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Triple Reunion layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:choose-the-join",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:adbf815bb10dcf72412fec388b00c734360e3fb90a0a329713357c6a4a66cfdd",
+      "title": "Choose the Join",
+      "description": "Route four red trains as three deliveries: merge one pair while the other two pass through.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "confluence",
+        "merging",
+        "crossings",
+        "counting",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 4,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 2,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Choose the Join layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:red-conveyor",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:1b2370bf71da19ad58c19de3dc0e3f14c86c2e056be8acf098768380beda87da",
+      "title": "Red Conveyor",
+      "description": "Merge three consecutive pairs from two red queues into three red deliveries.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "confluence",
+        "merging",
+        "queued-trains",
+        "repetition",
+        "multi-train",
+        "chapter-confluence"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red",
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 4,
+          "direction": "right",
+          "queue": [
+            "red",
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red",
+            "red",
+            "red"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Red Conveyor layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:green-junction",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:5a29baf9713525b296ec275c31e48570ec2ae777da763d27d2eaf8b04f9f4150",
+      "title": "Green Junction",
+      "description": "Bring blue and yellow together to make one green train.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "mixing",
+        "colors",
+        "multi-train",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "top",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "green"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:05:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Junction layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:orange-descent",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:c44358e77f104959c271b3828158d83242aec0c52ef3b432dd4e559508b2af44",
+      "title": "Orange Descent",
+      "description": "Bring red and yellow together at a downward junction to make one orange train.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "mixing",
+        "colors",
+        "multi-train",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "orange"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T21:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Orange Descent layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:purple-confluence",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:10279f7ea64636b0243f7787ef04cdb44981a51707c9cd2eea5813957f349d85",
+      "title": "Purple Confluence",
+      "description": "Join red and blue onto one eastbound rail. They merge into one purple train.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "mixing",
+        "colors",
+        "multi-train",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "purple"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T13:10:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Purple Confluence layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:green-timing",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:afa5456ba12755c6eee7c658f5f962abb9b5447aee5ed06ca0e2aaeba0007aac",
+      "title": "Green Timing",
+      "description": "Synchronize blue and yellow detours to make one green train.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "mixing",
+        "colors",
+        "multi-train",
+        "rocks",
+        "synchronization",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 6,
+          "direction": "top",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "green"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 5
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:15:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Timing layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:purple-press",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:aa207d8a1b17a1989e6df8b451c2babca6edea30f412001cd093e6fb43cd8abd",
+      "title": "Purple Press",
+      "description": "Press three synchronized red-blue pairs into a quota of three purple trains.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "colour-works",
+        "mixing",
+        "merging",
+        "queued-trains",
+        "purple",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "red",
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "blue",
+            "blue",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "purple",
+            "purple",
+            "purple"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Purple Press layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:green-crossing",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:eabfb225763a3663de8d2fecdc8a11c0723d9123f50b101ac38901734bd80284",
+      "title": "Green Crossing",
+      "description": "Collide blue and yellow at a perpendicular crossing so both departing trains become green.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "colour-works",
+        "mixing",
+        "crossings",
+        "pass-through-collision",
+        "multi-train",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "green"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "green"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Green Crossing layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:orange-companion",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:2b438b495a4ceaccfe031f1facd847f0d2047a02e17878889816d0ac049319ec",
+      "title": "Orange Companion",
+      "description": "Make orange from red and yellow, then synchronize it with an existing orange train.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "colour-works",
+        "mixing",
+        "staged-merging",
+        "orange",
+        "synchronization",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 6,
+          "y": 2,
+          "direction": "left",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 4,
+          "direction": "right",
+          "queue": [
+            "orange"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "orange"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Orange Companion layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:mirror-recipes",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:9dccb9e97e6db8a2a6ea86313c78768f2c889f0d1fe490c415097d34cc216a5b",
+      "title": "Mirror Recipes",
+      "description": "Synchronize two independent ingredient pairs to make green above and orange below.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "mixing",
+        "merging",
+        "synchronization",
+        "multi-train",
+        "colors",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 1,
+          "direction": "right",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 3,
+          "direction": "top",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 6,
+          "y": 5,
+          "direction": "left",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 3,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 1,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "green"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 5,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "orange"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Mirror Recipes layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:primary-schedule",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:47ea6f17c6a8d56d94a527fe5b704b9f27c35caac5a932e9a1c66e8fc3046d42",
+      "title": "Primary Schedule",
+      "description": "Pair three queued departures to make purple, green, then orange on one combiner.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "merging",
+        "combiners",
+        "mixing",
+        "colors",
+        "multi-train",
+        "queued-trains",
+        "chapter-colour-works"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red",
+            "blue",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 1,
+          "direction": "bottom",
+          "queue": [
+            "blue",
+            "yellow",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "purple",
+            "green",
+            "orange"
+          ]
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T18:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Primary Schedule layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:blue-wash",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:50808780acebc76b3896abaa5f061bc5bf1c3492be008428319479b4ce90a7da",
+      "title": "Blue Wash",
+      "description": "Send one red train straight through the blue painter and into the blue goal.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "painters",
+        "colors",
+        "routing",
+        "chapter-paint-shops"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "painter",
+          "x": 3,
+          "y": 3,
+          "segment": [
+            "left",
+            "right"
+          ],
+          "color": "blue"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Blue Wash layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:cobalt-paint-turn",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:2e1f8ff1c520757b9aa2d2295757869518551399d61275d77a2654b8cae5111a",
+      "title": "Cobalt Paint Turn",
+      "description": "Route a red train through the blue painter and use its built-in bend to reach the blue goal.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "routing",
+        "painters",
+        "colors",
+        "curves",
+        "chapter-paint-shops"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 5,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 1,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "painter",
+          "x": 3,
+          "y": 5,
+          "segment": [
+            "left",
+            "top"
+          ],
+          "color": "blue"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Cobalt Paint Turn layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:brush-and-blend",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:36deb3f9c173e363448664f193ae2813dd59bbef1718f9995fb61325b37e654f",
+      "title": "Brush and Blend",
+      "description": "Paint the red train blue, then synchronize it with yellow to make green.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "painters",
+        "mixing",
+        "merging",
+        "synchronization",
+        "colors",
+        "chapter-paint-shops"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 2,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 6,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "green"
+          ]
+        },
+        {
+          "kind": "painter",
+          "x": 2,
+          "y": 2,
+          "segment": [
+            "left",
+            "right"
+          ],
+          "color": "blue"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Brush and Blend layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:shared-brush",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:3f5258830ea0cb913863edc86112a74dcbe7f6a54e2aff42e241a4785a9d4af7",
+      "title": "Shared Brush",
+      "description": "Paint a four-train queue yellow, then let one switch divide it evenly between two goals.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "painters",
+        "queued-trains",
+        "switches",
+        "colors",
+        "chapter-paint-shops"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red",
+            "blue",
+            "purple",
+            "green"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 0,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "yellow",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "yellow",
+            "yellow"
+          ]
+        },
+        {
+          "kind": "painter",
+          "x": 2,
+          "y": 3,
+          "segment": [
+            "left",
+            "right"
+          ],
+          "color": "yellow"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Shared Brush layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:palette-wall",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:1f4840cab639d9457850411cfa823824fb7bc8dfe5836e1d700bf8f23811f9b7",
+      "title": "Palette Wall",
+      "description": "Use two differently oriented painters to route blue and yellow trains along opposite sides of a rock wall.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "painters",
+        "rocks",
+        "multi-train",
+        "colors",
+        "chapter-paint-shops"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 0,
+          "y": 1,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 6,
+          "y": 5,
+          "direction": "left",
+          "queue": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 2,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 4,
+          "y": 0,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 4
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 5
+        },
+        {
+          "kind": "painter",
+          "x": 2,
+          "y": 1,
+          "segment": [
+            "left",
+            "bottom"
+          ],
+          "color": "blue"
+        },
+        {
+          "kind": "painter",
+          "x": 4,
+          "y": 5,
+          "segment": [
+            "top",
+            "right"
+          ],
+          "color": "yellow"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Palette Wall layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:tangerine-fork",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:001b5b2ed891761a1453ec8740efcf89a2776f42173fabc19b82630d13c41504",
+      "title": "Tangerine Fork",
+      "description": "Feed one orange train into the scissors; it separates into yellow left and red right.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "splitters",
+        "scissors",
+        "colors",
+        "multi-train",
+        "color-decomposition",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 5,
+          "direction": "top",
+          "queue": [
+            "orange"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 1,
+          "y": 3,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 3,
+          "inputSide": "bottom"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T15:00:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Tangerine Fork layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:scissor-school",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:39567679c71bb9c477b282ab2dde21a930f5f1a3070840831f5dd52fd58fec2d",
+      "title": "Scissor School",
+      "description": "Send one red train through the scissors to make two matching red trains.",
+      "difficulty": "beginner",
+      "tags": [
+        "starter",
+        "routing",
+        "splitters",
+        "scissors",
+        "multi-train",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 1,
+          "y": 3,
+          "direction": "right",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 1,
+          "acceptedSides": [
+            "bottom"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 5,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 3,
+          "inputSide": "left"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T16:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Scissor School layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:forked-queue",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:ec2e95af8f57510c6ea51ef638ee0ecb34ce048f66c0d2c8ea8f40e5ec601762",
+      "title": "Forked Queue",
+      "description": "Split three purple trains into matching blue and red delivery queues.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "splitters",
+        "scissors",
+        "queued-trains",
+        "color-decomposition",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 6,
+          "direction": "top",
+          "queue": [
+            "purple",
+            "purple",
+            "purple"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 3,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "blue",
+            "blue",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 3,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red",
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 3,
+          "inputSide": "bottom"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Forked Queue layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:twin-shears",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:3558c71930d10cb7ecd8f1ab851d57f32e272e4a8bcbc4552209e9354eddb534",
+      "title": "Twin Shears",
+      "description": "Decompose orange and green in separate scissors and deliver all four components.",
+      "difficulty": "intermediate",
+      "tags": [
+        "starter",
+        "splitters",
+        "scissors",
+        "multi-train",
+        "crossings",
+        "color-decomposition",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 2,
+          "y": 4,
+          "direction": "top",
+          "queue": [
+            "orange"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 4,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "green"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 2,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 2,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 3,
+          "y": 4,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 2,
+          "y": 2,
+          "inputSide": "bottom"
+        },
+        {
+          "kind": "splitter",
+          "x": 4,
+          "y": 4,
+          "inputSide": "top"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Twin Shears layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:split-and-blend",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:fa9cab516125ada7d269e4994b4d61a928a3223b5943484576ff8dc37100d6ca",
+      "title": "Split and Blend",
+      "description": "Deliver the blue half of purple, then combine its red half with yellow to make orange.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "splitters",
+        "scissors",
+        "mixing",
+        "merging",
+        "synchronization",
+        "color-decomposition",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 6,
+          "direction": "top",
+          "queue": [
+            "purple"
+          ]
+        },
+        {
+          "kind": "outlet",
+          "x": 5,
+          "y": 0,
+          "direction": "bottom",
+          "queue": [
+            "yellow"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 4,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 4,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "orange"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 4,
+          "inputSide": "bottom"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Split and Blend layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:second-pass",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:4a361c7d6af9b3a3b0d77664d472f7e45fb3d07d8aca9a26544fe5d41720212e",
+      "title": "Second Pass",
+      "description": "Loop one red branch through the scissors again, then let the switch send its second pass to the final goal.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "splitters",
+        "scissors",
+        "switches",
+        "loops",
+        "multi-train",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 6,
+          "direction": "top",
+          "queue": [
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 3,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "red",
+            "red"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 5,
+          "y": 6,
+          "acceptedSides": [
+            "top"
+          ],
+          "required": [
+            "red"
+          ]
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 3,
+          "inputSide": "bottom"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Second Pass layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "starter:stone-shears",
+      "ruleset": "classic@1",
+      "contentHash": "sha256:21cfb951d53ed1887b711fab19ed32c3bf3758f2ec1ef1565ca3e37862e19fd2",
+      "title": "Stone Shears",
+      "description": "Split an orange-green-purple queue and route both changing manifests around a rock barrier.",
+      "difficulty": "expert",
+      "tags": [
+        "starter",
+        "splitters",
+        "scissors",
+        "queued-trains",
+        "rocks",
+        "color-decomposition",
+        "chapter-scissor-yard"
+      ],
+      "width": 7,
+      "height": 7,
+      "pieces": [
+        {
+          "kind": "outlet",
+          "x": 3,
+          "y": 6,
+          "direction": "top",
+          "queue": [
+            "orange",
+            "green",
+            "purple"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 0,
+          "y": 1,
+          "acceptedSides": [
+            "right"
+          ],
+          "required": [
+            "yellow",
+            "blue",
+            "blue"
+          ]
+        },
+        {
+          "kind": "goal",
+          "x": 6,
+          "y": 1,
+          "acceptedSides": [
+            "left"
+          ],
+          "required": [
+            "red",
+            "yellow",
+            "red"
+          ]
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 1
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "kind": "rock",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "rock",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "kind": "splitter",
+          "x": 3,
+          "y": 4,
+          "inputSide": "bottom"
+        }
+      ],
+      "license": {
+        "status": "cleared",
+        "spdxExpression": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "copyrightHolders": [
+          "OpenTrainyard contributors"
+        ],
+        "attribution": []
+      },
+      "provenance": {
+        "origin": "clean-room",
+        "createdAt": "2026-07-30T22:30:00-06:00",
+        "creators": [
+          {
+            "name": "OpenTrainyard contributors",
+            "role": "puzzle designer"
+          }
+        ],
+        "sources": [],
+        "statement": "Original clean-room Stone Shears layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+      }
+    }
+  ]
+}

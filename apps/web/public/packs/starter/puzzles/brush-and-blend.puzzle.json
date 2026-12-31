@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:brush-and-blend",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:36deb3f9c173e363448664f193ae2813dd59bbef1718f9995fb61325b37e654f",
+  "title": "Brush and Blend",
+  "description": "Paint the red train blue, then synchronize it with yellow to make green.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "painters",
+    "mixing",
+    "merging",
+    "synchronization",
+    "colors",
+    "chapter-paint-shops"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 6,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "green"
+      ]
+    },
+    {
+      "kind": "painter",
+      "x": 2,
+      "y": 2,
+      "segment": [
+        "left",
+        "right"
+      ],
+      "color": "blue"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Brush and Blend layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

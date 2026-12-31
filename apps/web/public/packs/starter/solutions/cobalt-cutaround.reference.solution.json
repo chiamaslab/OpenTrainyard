@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:cobalt-cutaround:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:84e035db55b02e8dddcb5b1a6b2854d90f7b4fc51cc58cbe278877f2bc174044",
+  "puzzleId": "starter:cobalt-cutaround",
+  "puzzleHash": "sha256:3583dace7ffd37ff573d99b85b0f6e23e6208b7f77a9323e7310de25999f99cd",
+  "title": "Cobalt Cutaround reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 3,
+      "segments": [
+        [
+          "left",
+          "top"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "segments": [
+        [
+          "bottom",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T09:07:54-06:00"
+  },
+  "metrics": {
+    "trackCells": 7,
+    "segmentCount": 7,
+    "ticks": 9
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Cobalt Cutaround layout."
+  }
+}

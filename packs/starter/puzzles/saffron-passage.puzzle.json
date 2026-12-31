@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:saffron-passage",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:d26549cfa95cae6fca4c7796756a534dfb52719189ca14d33d32840d5544baf6",
+  "title": "Saffron Passage",
+  "description": "Thread one yellow train through a rock-lined middle passage.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "curves",
+    "colors",
+    "rocks",
+    "chapter-trackwork"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 4
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "kind": "rock",
+      "x": 4,
+      "y": 4
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Saffron Passage layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

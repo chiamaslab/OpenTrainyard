@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:stone-shears",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:21cfb951d53ed1887b711fab19ed32c3bf3758f2ec1ef1565ca3e37862e19fd2",
+  "title": "Stone Shears",
+  "description": "Split an orange-green-purple queue and route both changing manifests around a rock barrier.",
+  "difficulty": "expert",
+  "tags": [
+    "starter",
+    "splitters",
+    "scissors",
+    "queued-trains",
+    "rocks",
+    "color-decomposition",
+    "chapter-scissor-yard"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 6,
+      "direction": "top",
+      "queue": [
+        "orange",
+        "green",
+        "purple"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 0,
+      "y": 1,
+      "acceptedSides": [
+        "right"
+      ],
+      "required": [
+        "yellow",
+        "blue",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 1,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red",
+        "yellow",
+        "red"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 4,
+      "y": 2
+    },
+    {
+      "kind": "splitter",
+      "x": 3,
+      "y": 4,
+      "inputSide": "bottom"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Stone Shears layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

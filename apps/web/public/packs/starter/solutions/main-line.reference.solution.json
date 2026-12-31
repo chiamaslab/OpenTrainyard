@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:main-line:reference",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:953b814d1813038b89dcc71ac4ea1a79929b648e731e50cd96520fbd41eac4d4",
+  "puzzleId": "starter:main-line",
+  "puzzleHash": "sha256:4637ec006cd5f93242fc289b32576c8bf082664f31a38e3f5e4f1c3d01dba3f9",
+  "title": "Main Line reference solution",
+  "tracks": [
+    {
+      "x": 2,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "segments": [
+        [
+          "left",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 3,
+      "segments": [
+        [
+          "top",
+          "bottom"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "segments": [
+        [
+          "top",
+          "right"
+        ]
+      ],
+      "active": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "segments": [
+        [
+          "left",
+          "right"
+        ]
+      ],
+      "active": 0
+    }
+  ],
+  "outcome": {
+    "status": "won",
+    "verification": "engine",
+    "verifiedAt": "2026-07-30T00:00:00-06:00"
+  },
+  "metrics": {
+    "trackCells": 5,
+    "segmentCount": 5,
+    "ticks": 7
+  },
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T00:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "solution author"
+      }
+    ],
+    "sources": [],
+    "statement": "Original reference solution authored for the clean-room Main Line layout."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:purple-confluence",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:10279f7ea64636b0243f7787ef04cdb44981a51707c9cd2eea5813957f349d85",
+  "title": "Purple Confluence",
+  "description": "Join red and blue onto one eastbound rail. They merge into one purple train.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "mixing",
+    "colors",
+    "multi-train",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "purple"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T13:10:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Purple Confluence layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

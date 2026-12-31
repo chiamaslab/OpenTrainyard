@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:signal-steps",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:2a354810797ff30701f9f2f70dcaea1ef514e786836864cbf7fdfdbb50997026",
+  "title": "Signal Steps",
+  "description": "Dispatch a yellow-red-blue queue up a compact staircase of curves.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "curves",
+    "colors",
+    "queued-trains",
+    "chapter-dispatch"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 5,
+      "direction": "right",
+      "queue": [
+        "yellow",
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 1,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "yellow",
+        "red",
+        "blue"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T00:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Signal Steps layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

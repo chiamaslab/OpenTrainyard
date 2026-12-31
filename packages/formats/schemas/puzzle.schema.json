@@ -1,0 +1,312 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "puzzle.schema.json",
+  "title": "OpenTrainyard Puzzle",
+  "description": "A fixed 7x7 classic@1 board without player-drawn track.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "ruleset",
+    "contentHash",
+    "title",
+    "width",
+    "height",
+    "pieces",
+    "license",
+    "provenance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset"
+    },
+    "contentHash": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "expert",
+        "unrated"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$",
+        "maxLength": 50
+      },
+      "uniqueItems": true
+    },
+    "width": {
+      "type": "integer",
+      "const": 7
+    },
+    "height": {
+      "type": "integer",
+      "const": 7
+    },
+    "pieces": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 49,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/outlet"
+          },
+          {
+            "$ref": "#/$defs/goal"
+          },
+          {
+            "$ref": "#/$defs/rock"
+          },
+          {
+            "$ref": "#/$defs/painter"
+          },
+          {
+            "$ref": "#/$defs/splitter"
+          }
+        ]
+      }
+    },
+    "license": {
+      "$ref": "common.schema.json#/$defs/license"
+    },
+    "provenance": {
+      "$ref": "common.schema.json#/$defs/provenance"
+    },
+    "legacyRaw": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/legacyRaw"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "properties": {
+        "pieces": {
+          "type": "array",
+          "contains": {
+            "$ref": "#/$defs/outlet"
+          },
+          "minContains": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "pieces": {
+          "type": "array",
+          "contains": {
+            "$ref": "#/$defs/goal"
+          },
+          "minContains": 1
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "x": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "y": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "colors": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "$ref": "common.schema.json#/$defs/color"
+      }
+    },
+    "segment": {
+      "type": "array",
+      "enum": [
+        [
+          "left",
+          "top"
+        ],
+        [
+          "top",
+          "bottom"
+        ],
+        [
+          "top",
+          "right"
+        ],
+        [
+          "left",
+          "bottom"
+        ],
+        [
+          "left",
+          "right"
+        ],
+        [
+          "bottom",
+          "right"
+        ]
+      ]
+    },
+    "outlet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "x",
+        "y",
+        "direction",
+        "queue"
+      ],
+      "properties": {
+        "kind": {
+          "const": "outlet"
+        },
+        "x": {
+          "$ref": "#/$defs/x"
+        },
+        "y": {
+          "$ref": "#/$defs/y"
+        },
+        "direction": {
+          "$ref": "common.schema.json#/$defs/side"
+        },
+        "queue": {
+          "$ref": "#/$defs/colors"
+        }
+      }
+    },
+    "goal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "x",
+        "y",
+        "acceptedSides",
+        "required"
+      ],
+      "properties": {
+        "kind": {
+          "const": "goal"
+        },
+        "x": {
+          "$ref": "#/$defs/x"
+        },
+        "y": {
+          "$ref": "#/$defs/y"
+        },
+        "acceptedSides": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/side"
+          }
+        },
+        "required": {
+          "$ref": "#/$defs/colors"
+        }
+      }
+    },
+    "rock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "kind": {
+          "const": "rock"
+        },
+        "x": {
+          "$ref": "#/$defs/x"
+        },
+        "y": {
+          "$ref": "#/$defs/y"
+        }
+      }
+    },
+    "painter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "x",
+        "y",
+        "segment",
+        "color"
+      ],
+      "properties": {
+        "kind": {
+          "const": "painter"
+        },
+        "x": {
+          "$ref": "#/$defs/x"
+        },
+        "y": {
+          "$ref": "#/$defs/y"
+        },
+        "segment": {
+          "$ref": "#/$defs/segment"
+        },
+        "color": {
+          "$ref": "common.schema.json#/$defs/color"
+        }
+      }
+    },
+    "splitter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "x",
+        "y",
+        "inputSide"
+      ],
+      "properties": {
+        "kind": {
+          "const": "splitter"
+        },
+        "x": {
+          "$ref": "#/$defs/x"
+        },
+        "y": {
+          "$ref": "#/$defs/y"
+        },
+        "inputSide": {
+          "$ref": "common.schema.json#/$defs/side"
+        }
+      }
+    }
+  }
+}

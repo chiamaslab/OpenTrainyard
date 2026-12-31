@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "OpenTrainyard common format definitions",
+  "description": "Shared definitions for OpenTrainyard content documents. This file is a schema library and is not itself a content document.",
+  "$defs": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Version 1 of the enclosing document type."
+    },
+    "ruleset": {
+      "type": "string",
+      "const": "classic@1",
+      "description": "The deterministic rules contract used by this first format release."
+    },
+    "stableId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*(?::[a-z0-9][a-z0-9._-]*)+$",
+      "maxLength": 200,
+      "description": "A lowercase, namespaced identifier. IDs are stable names, not display titles or hashes."
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$",
+      "description": "A lowercase SHA-256 digest with an explicit algorithm prefix."
+    },
+    "side": {
+      "type": "string",
+      "enum": [
+        "top",
+        "right",
+        "bottom",
+        "left"
+      ]
+    },
+    "color": {
+      "type": "string",
+      "enum": [
+        "red",
+        "blue",
+        "yellow",
+        "orange",
+        "green",
+        "purple",
+        "brown"
+      ]
+    },
+    "creator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "role"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "spdxExpression",
+        "copyrightHolders",
+        "attribution"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "cleared",
+            "unknown",
+            "restricted"
+          ]
+        },
+        "spdxExpression": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "An SPDX expression, or NOASSERTION while rights remain unknown."
+        },
+        "licenseUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "copyrightHolders": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "uniqueItems": true
+        },
+        "attribution": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "uniqueItems": true
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "const": "cleared"
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "required": [
+              "licenseUrl"
+            ],
+            "properties": {
+              "licenseUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "spdxExpression": {
+                "not": {
+                  "const": "NOASSERTION"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "status"
+            ],
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "spdxExpression": {
+                "const": "NOASSERTION"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "retrievedAt",
+        "sha256",
+        "role"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "permissionNote": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "createdAt",
+        "creators",
+        "sources",
+        "statement"
+      ],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "enum": [
+            "clean-room",
+            "imported",
+            "generated",
+            "unknown"
+          ]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "creators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/creator"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        }
+      }
+    },
+    "legacyRaw": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "raw",
+        "rawSha256"
+      ],
+      "properties": {
+        "format": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*(?:@[a-z0-9][a-z0-9._-]*)?$",
+          "maxLength": 100
+        },
+        "raw": {
+          "type": "string",
+          "maxLength": 1048576
+        },
+        "rawSha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "retrievedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

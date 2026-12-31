@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "collection.schema.json",
+  "title": "OpenTrainyard Collection",
+  "description": "An ordered, independently licensed list of exact Puzzle revisions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "ruleset",
+    "contentHash",
+    "title",
+    "entries",
+    "license",
+    "provenance"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/stableId"
+    },
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset"
+    },
+    "contentHash": {
+      "$ref": "common.schema.json#/$defs/sha256"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$",
+        "maxLength": 50
+      },
+      "uniqueItems": true
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "license": {
+      "$ref": "common.schema.json#/$defs/license"
+    },
+    "provenance": {
+      "$ref": "common.schema.json#/$defs/provenance"
+    },
+    "legacyRaw": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/legacyRaw"
+      }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "puzzleId",
+        "puzzleHash"
+      ],
+      "properties": {
+        "puzzleId": {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        "puzzleHash": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "recommendedSolutionId": {
+          "$ref": "common.schema.json#/$defs/stableId"
+        },
+        "recommendedSolutionHash": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        }
+      },
+      "dependentRequired": {
+        "recommendedSolutionId": [
+          "recommendedSolutionHash"
+        ],
+        "recommendedSolutionHash": [
+          "recommendedSolutionId"
+        ]
+      }
+    }
+  }
+}

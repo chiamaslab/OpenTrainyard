@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:branching-yard",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:d3fe17d2bb7415e44fbb4758d482c9c682623b217e522927a0e209a2863aee4a",
+  "title": "Branching Yard",
+  "description": "Send three departures through a two-switch tree around the rock gate and into separate goals.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "dispatch",
+    "switches",
+    "queued-trains",
+    "multi-goal",
+    "rocks",
+    "chapter-dispatch"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red",
+        "red",
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 0,
+      "acceptedSides": [
+        "bottom"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 2,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 4,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 4,
+      "y": 3
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 4
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Branching Yard layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

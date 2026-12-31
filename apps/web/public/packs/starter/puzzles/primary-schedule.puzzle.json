@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:primary-schedule",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:47ea6f17c6a8d56d94a527fe5b704b9f27c35caac5a932e9a1c66e8fc3046d42",
+  "title": "Primary Schedule",
+  "description": "Pair three queued departures to make purple, green, then orange on one combiner.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "mixing",
+    "colors",
+    "multi-train",
+    "queued-trains",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 3,
+      "direction": "right",
+      "queue": [
+        "red",
+        "blue",
+        "yellow"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "blue",
+        "yellow",
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "purple",
+        "green",
+        "orange"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T18:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Primary Schedule layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

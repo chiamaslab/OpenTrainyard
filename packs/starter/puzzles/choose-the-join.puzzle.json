@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:choose-the-join",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:adbf815bb10dcf72412fec388b00c734360e3fb90a0a329713357c6a4a66cfdd",
+  "title": "Choose the Join",
+  "description": "Route four red trains as three deliveries: merge one pair while the other two pass through.",
+  "difficulty": "expert",
+  "tags": [
+    "starter",
+    "confluence",
+    "merging",
+    "crossings",
+    "counting",
+    "multi-train",
+    "chapter-confluence"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 2,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 4,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 4,
+      "y": 0,
+      "direction": "bottom",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 2,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 4,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 4,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Choose the Join layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

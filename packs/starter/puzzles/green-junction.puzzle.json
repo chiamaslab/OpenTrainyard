@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:green-junction",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:5a29baf9713525b296ec275c31e48570ec2ae777da763d27d2eaf8b04f9f4150",
+  "title": "Green Junction",
+  "description": "Bring blue and yellow together to make one green train.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "mixing",
+    "colors",
+    "multi-train",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 5,
+      "direction": "top",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "green"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T21:05:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Green Junction layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

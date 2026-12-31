@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:rockline-manifest",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:edb354291894d4be073c12b09c9d08b1c3d5d125db0b45148afde5b82642868b",
+  "title": "Rockline Manifest",
+  "description": "Deliver three queued manifests through separate rock-lined corridors.",
+  "difficulty": "expert",
+  "tags": [
+    "starter",
+    "routing",
+    "curves",
+    "colors",
+    "multi-train",
+    "queued-trains",
+    "rocks",
+    "chapter-dispatch"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 1,
+      "direction": "right",
+      "queue": [
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 5,
+      "y": 3,
+      "direction": "left",
+      "queue": [
+        "blue",
+        "yellow",
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 5,
+      "direction": "right",
+      "queue": [
+        "yellow",
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 2,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 1,
+      "y": 3,
+      "acceptedSides": [
+        "right"
+      ],
+      "required": [
+        "blue",
+        "yellow",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 5,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "yellow",
+        "red"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 1,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "kind": "rock",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 3
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "kind": "rock",
+      "x": 5,
+      "y": 4
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T09:07:54-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Rockline Manifest layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

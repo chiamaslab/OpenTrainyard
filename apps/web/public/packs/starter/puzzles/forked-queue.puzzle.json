@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:forked-queue",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:ec2e95af8f57510c6ea51ef638ee0ecb34ce048f66c0d2c8ea8f40e5ec601762",
+  "title": "Forked Queue",
+  "description": "Split three purple trains into matching blue and red delivery queues.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "splitters",
+    "scissors",
+    "queued-trains",
+    "color-decomposition",
+    "chapter-scissor-yard"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 6,
+      "direction": "top",
+      "queue": [
+        "purple",
+        "purple",
+        "purple"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 0,
+      "y": 3,
+      "acceptedSides": [
+        "right"
+      ],
+      "required": [
+        "blue",
+        "blue",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red",
+        "red",
+        "red"
+      ]
+    },
+    {
+      "kind": "splitter",
+      "x": 3,
+      "y": 3,
+      "inputSide": "bottom"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T22:30:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Forked Queue layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

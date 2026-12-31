@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:tangerine-fork",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:001b5b2ed891761a1453ec8740efcf89a2776f42173fabc19b82630d13c41504",
+  "title": "Tangerine Fork",
+  "description": "Feed one orange train into the scissors; it separates into yellow left and red right.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "splitters",
+    "scissors",
+    "colors",
+    "multi-train",
+    "color-decomposition",
+    "chapter-scissor-yard"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 5,
+      "direction": "top",
+      "queue": [
+        "orange"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 1,
+      "y": 3,
+      "acceptedSides": [
+        "right"
+      ],
+      "required": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "red"
+      ]
+    },
+    {
+      "kind": "splitter",
+      "x": 3,
+      "y": 3,
+      "inputSide": "bottom"
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T15:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Tangerine Fork layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

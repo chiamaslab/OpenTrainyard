@@ -1,0 +1,19 @@
+[package]
+name = "trainyard-core"
+version = "0.1.0"
+edition = "2021"
+license = "CC0-1.0"
+description = "Deterministic, renderer-independent rules engine for OpenTrainyard"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["wasm"]
+wasm = ["dep:wasm-bindgen"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wasm-bindgen = { version = "0.2", optional = true }

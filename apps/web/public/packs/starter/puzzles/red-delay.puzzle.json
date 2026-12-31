@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:red-delay",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:971404b23cfe38c9b0bbaa4e24fa652b0d752f27a853b7fd88fcbaff64540166",
+  "title": "Red Delay",
+  "description": "Give the nearer red train a detour so both trains reach the combiner together.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "multi-train",
+    "crossings",
+    "synchronization",
+    "chapter-confluence"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 3,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "red"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 3,
+      "y": 6,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T21:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Red Delay layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:main-line",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:4637ec006cd5f93242fc289b32576c8bf082664f31a38e3f5e4f1c3d01dba3f9",
+  "title": "Main Line",
+  "description": "Guide one blue train through an offset detour.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "straight",
+    "curves",
+    "colors",
+    "chapter-trackwork"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 4,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "blue"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T00:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Main Line layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

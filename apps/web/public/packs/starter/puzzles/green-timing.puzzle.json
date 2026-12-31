@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:green-timing",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:afa5456ba12755c6eee7c658f5f962abb9b5447aee5ed06ca0e2aaeba0007aac",
+  "title": "Green Timing",
+  "description": "Synchronize blue and yellow detours to make one green train.",
+  "difficulty": "intermediate",
+  "tags": [
+    "starter",
+    "routing",
+    "merging",
+    "combiners",
+    "mixing",
+    "colors",
+    "multi-train",
+    "rocks",
+    "synchronization",
+    "chapter-colour-works"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 0,
+      "y": 2,
+      "direction": "right",
+      "queue": [
+        "blue"
+      ]
+    },
+    {
+      "kind": "outlet",
+      "x": 4,
+      "y": 6,
+      "direction": "top",
+      "queue": [
+        "yellow"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 6,
+      "y": 3,
+      "acceptedSides": [
+        "left"
+      ],
+      "required": [
+        "green"
+      ]
+    },
+    {
+      "kind": "rock",
+      "x": 2,
+      "y": 2
+    },
+    {
+      "kind": "rock",
+      "x": 3,
+      "y": 5
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T18:15:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Green Timing layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}

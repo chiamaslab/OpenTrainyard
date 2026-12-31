@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "starter:cross-town",
+  "ruleset": "classic@1",
+  "contentHash": "sha256:404f70216eae3a7ad6bb457d1c2a6879badf51f63e4d05f4b93dae7fb268a7e3",
+  "title": "Cross Town",
+  "description": "Send a red-blue pair south then east along one shared line.",
+  "difficulty": "beginner",
+  "tags": [
+    "starter",
+    "routing",
+    "curves",
+    "colors",
+    "queued-trains",
+    "chapter-dispatch"
+  ],
+  "width": 7,
+  "height": 7,
+  "pieces": [
+    {
+      "kind": "outlet",
+      "x": 1,
+      "y": 1,
+      "direction": "bottom",
+      "queue": [
+        "red",
+        "blue"
+      ]
+    },
+    {
+      "kind": "goal",
+      "x": 5,
+      "y": 5,
+      "acceptedSides": [
+        "top"
+      ],
+      "required": [
+        "red",
+        "blue"
+      ]
+    }
+  ],
+  "license": {
+    "status": "cleared",
+    "spdxExpression": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "copyrightHolders": [
+      "OpenTrainyard contributors"
+    ],
+    "attribution": []
+  },
+  "provenance": {
+    "origin": "clean-room",
+    "createdAt": "2026-07-30T00:00:00-06:00",
+    "creators": [
+      {
+        "name": "OpenTrainyard contributors",
+        "role": "puzzle designer"
+      }
+    ],
+    "sources": [],
+    "statement": "Original clean-room Cross Town layout authored for OpenTrainyard without copying a Trainyard puzzle, name, solution, art asset, or data record."
+  }
+}
